@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+code/cache/
+code/results/rq2/logs/
+# NDI document text (SDAIA) - rebuild locally, do not commit
+code/data/*.pdf
+code/data/ndi_pages.json
+code/data/ndi_passages.json
+code/data/chunks_*.json
+code/data/words.json
+code/data/rq2_contexts*.json
+code/data/manual_supplements.json
+code/data/ndi_reference.json
+code/colab/*.zip

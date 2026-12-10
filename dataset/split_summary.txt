@@ -1,0 +1,30 @@
+Total: 592  human=376  ai_gemini=100  ai_qwen=93  sdaia=23
+Fine-tuning pool: 474  human=301  ai_gemini=80  ai_qwen=74  sdaia=19
+Held-out test:    118  human=75  ai_gemini=20  ai_qwen=19  sdaia=4
+
+Folds (validation fold composition; training = pool - fold)
+fold  human  gemini  qwen  sdaia   AI  valid  train
+   1     61      16    15      4   31     96    378
+   2     60      16    15      4   31     95    379
+   3     60      16    15      4   31     95    379
+   4     60      16    15      4   31     95    379
+   5     60      16    14      3   30     93    381
+
+Domain x source (all questions)
+domain    human   AI  sdaia  total  test
+DG           48   22      0     70    13
+MCM          20   17      3     40     9
+DQ           38   16      1     55    10
+DO           28   16      0     44    10
+DSI          32   16      4     52    11
+DAM          23   13      0     36     7
+RMD          18   15      1     34     7
+BIA          29   14      2     45     9
+DVR          13   12      0     25     5
+OD           21   14      2     37     6
+DC           25    8      0     33     7
+PDP          38    7      0     45     9
+FOI          14    8      0     22     5
+DCM          17   15      0     32     6
+OE            0    0      5      5     1
+GENERAL      12    0      5     17     3

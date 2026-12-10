@@ -1,0 +1,1842 @@
+{
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#8": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية لكنها تذكر 'Level 3' بدلاً من ذكر رمز المعيار أو مواصفاته كما هو مطلوب."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#3": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة شملت جميع العناصر المطلوبة في الإجابة المرجعية وأضافت تفاصيل تدعم الامتثال للمعيار DG.MQ.1 دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#1": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج نفسه الوارد في الإجابة المرجعية دون تناقض معها."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#2": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر المتطلب الأساسي (تقرير حالة التنفيذ ونسب الإنجاز) لكنها تركز على خطة النمذجة والهيكلة دون ذكر جميع الأنشطة المنفذة بشكل عام كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#7": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة لم تذكر تقرير حالة التنفيذ أو نسبة الإنجاز وبدلاً من ذلك أشارت إلى وثيقة غير مرتبطة مباشرة بالمطلوب حسب المعيار DG.MQ.1."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#4": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة لم تذكر أي رمز من رموز مواصفات المعيار DG.MQ.1 أو رموز مواصفاته (DG.1.1، DG.1.2، DG.1.3، DG.1.4، DG.6.1، DG.7.2) بل ذكرت رموزاً غير مطلوبة، وبالتالي لم تشر للمعيار الصحيح."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#5": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة صحيحة ومتفقة مع المرجعية لكنها لم تذكر رموز المواصفات (مثل DG.1.1 وغيرها) رغم ذكرها للمعيار والمستوى بشكل عام."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#14": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة ذكرت قرارات التعيين والأوصاف الوظيفية لكنها أغفلت ذكر الأدلة التي تثبت ممارسة الأدوار فعليًا كما ورد في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#12": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب بشكل صحيح وتشير إلى ضرورة وجود مسمى رسمي ووصف وظيفي معتمد ومتوافق مع الدليل التنظيمي، وتذكر مستوى النضج دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#9": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر حالة المؤشر فقط وتغفل ذكر القيمة الفعلية مقابل المستهدفة وتحليل الأداء والتوصيات للتحسين."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#15": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة صحيحة في شمول الأدوار وذكرت المعيار، لكنها أغفلت توضيح ضرورة تحديد المسؤوليات في وصف وظيفي معتمد كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#16": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلبات الأساسية (الأدوار والمسؤوليات) وتستند للمعيار الصحيح DG.4.5 دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#17": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر توثيق الأدوار والمسؤوليات في الهيكل التنظيمي والوصف الوظيفي، وهو ما يتفق مع الإجابة المرجعية ومع متطلبات المعيار DG.MQ.3 ورموزه ذات الصلة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#18": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلبات والمعيار ومستوى النضج نفسه الوارد في الإجابة المرجعية دون تناقض، مع توضيح تفاصيل إضافية متوافقة مع الدليل التنظيمي."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#6": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر التوافق مع الاستراتيجية الوطنية، لكنها تركز على تقارير حالة تنفيذ خطة التغيير وأنشطة التوعية دون الربط الصريح بين أهداف وأنشطة الخطة وأهداف الاستراتيجية كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#19": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتوضح أهمية قرارات التعيين لكنها لم تذكر رمز المعيار أو رموز المواصفات المطلوبة صراحة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#26": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج نفسه كما في الإجابة المرجعية دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#21": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية وتفصل الأدلة المطلوبة لكنها لم تذكر رمز المعيار أو مواصفاته كما هو مطلوب."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#23": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة توسعت في الشرح وذكرت ممارسات إضافية لكنها لم تركز بشكل كافٍ على تطوير المهارات والقدرات للأدوار المعنية كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#20": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة أشارت إلى الدليل التنظيمي كمرجع للمسؤوليات لكنها لم تذكر الهيكل التنظيمي أو الأدوار أو الأوصاف الوظيفية كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#27": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر المعيار DG.MQ.4 وبعض متطلبات التوثيق لكنها تغفل ذكر عناصر أساسية مثل طلب التغيير، الإجراء المتخذ، حالة التنفيذ، والنتيجة كما وردت في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#28": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية لكنها أغفلت ذكر عناصر التوعية والتواصل وضبط التغيير وبناء القدرات، ولم تذكر رموز المواصفات المطلوبة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#29": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلبات والمعيار DG.MQ.4 وتفصّل مؤشرات الأداء والتقارير الدورية والتحسينات، دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#31": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر تقديم تقرير عملية جودة البيانات الوصفية وتفصل محتواه بما يتسق مع الإجابة المرجعية ومعايير MCM.MQ.3 دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#32": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة توسعت بشكل صحيح في العمليات المطلوبة لكنها أغفلت ذكر سجل التغييرات بشكل صريح كما ورد في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#35": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية في ذكر الدليل التشغيلي ومستوى النضج لكنها لم تذكر أتمتة إدارة الـMetadata بشكل صريح كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#39": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تشرح المتطلبات بشكل موسع وصحيح لكنها لم تذكر سجل الصلاحيات تحديداً كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#36": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج نفسه الوارد في الإجابة المرجعية مع تفاصيل إضافية دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#34": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة لم تذكر توثيق سجل الصلاحيات على دليل البيانات الوصفية كما في الإجابة المرجعية، وبدلاً من ذلك ركزت على الشروحات والشهادات المعتمدة، وهو متطلب مختلف."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#38": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلبات والمعيار ومستوى النضج بشكل صحيح ومفصل دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#48": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة توسعت في التفاصيل لكنها لم تذكر صراحةً أدلة تنفيذ خطة الاستبقاء، وهو جزء أساسي من الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#47": {
+  "label": "partial",
+  "reason": "الإجابة المولدة صحيحة في المضمون لكنها تشير إلى معيار ومستوى نضج مختلف (DO.MQ.2 بدلاً من DO.MQ.1)، ولم تذكر رموز مواصفات المعيار الصحيح."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#51": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تذكر متطلبات توثيق التغيير بشكل موسع ومتسق مع المعيار لكنها تغفل ذكر تقرير استخدام السعة الفعلية مقابل المتاحة كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#40": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتوضح وجود تقارير وعمليات رسمية لكنها لم تذكر صراحة أتمتة إدارة الـMetadata كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#41": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تذكر المعيار ومستوى النضج وتفصّل الإجراءات بشكل صحيح لكنها لم تذكر صراحة تقرير مراجعة وتحسين فهرس البيانات كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#50": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر المتطلبات العامة والمتعلقة بالتحسين المستمر والتقارير لكنها لم تذكر بشكل صريح خطة السعة التخزينية أو توقع الاحتياج المستقبلي كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#43": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتغطي متطلبات المعيار لكنها توسعت كثيراً وذكرت تفاصيل إضافية ليست مطلوبة صراحة في السؤال، ما قد يشتت عن التركيز على تقرير الجودة ونتائج المراجعة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#53": {
+  "label": "incorrect",
+  "reason": "الإجابة المولدة استندت إلى معيار DO.MQ.2 وليس DO.MQ.1 أو رموز مواصفاته، ولم تذكر أدلة تنفيذ خطة التخزين والاستبقاء كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#52": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية وتذكر الحاجة لتقرير التحسين المستمر لكنها توسعت في التفاصيل ولم تذكر صراحة تقرير تقييم تقنية قواعد البيانات كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#56": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر المتطلب والمعيار، لكنها توسعت في التفاصيل وذكرت مستوى النضج (Level 4) دون أن يكون ذلك محدداً في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#57": {
+  "label": "incorrect",
+  "reason": "الإجابة المولدة استندت إلى معيار ومستوى نضج مختلف (DO.MQ.2/مستوى 4) ولم تذكر تقرير تقييم تقنية قواعد البيانات أو أي من رموز مواصفات معيار DO.MQ.1."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#42": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تشرح دور مؤشرات الأداء في إثبات البيانات الوصفية لكنها تغفل ذكر تقرير تحديث البيانات الوصفية مع سجل التغييرات كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#54": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة تذكر معياراً خاطئاً (DO.MQ.2 بدلاً من DO.MQ.1) ولا تشير إلى مؤشرات المتابعة أو التنبؤ بالاحتياج كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#59": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية لكنها تركز فقط على وثائق تعليمات النسخ الاحتياطي وتغفل ذكر التحقق الدوري من اكتمال النسخ."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#55": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تذكر متطلبات مرتبطة بالتخزين والنسخ الاحتياطي لكنها تغفل ذكر خطة السعة التخزينية وتوقع الاحتياج المستقبلي كما ورد في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#61": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة صحيحة من حيث اشتراط إثبات التنفيذ وذكرت المعيار ومستوى النضج، لكنها لم تذكر صراحةً أمثلة الأدلة مثل سجلات النسخ الاحتياطي ونتائج التحقق كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#60": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر أهمية التخطيط والتنظيم للنسخ الاحتياطي لكنها تغفل صراحةً متطلب التحقق من قابلية الاستعادة (الاسترداد) كما ورد في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#64": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر متابعة النسخ الاحتياطي والتعافي، لكنها لم تذكر صراحة إجراءات الاستعادة أو الأدوار والمسؤوليات المعتمدة كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#68": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر خطة استمرارية الأعمال والتعافي من الكوارث وتفصل في متطلبات المعيار DO.MQ.3 دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#62": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر متطلبات توثيق شاملة لكنها تغفل ذكر نتائج اختبار الاسترجاع وإثبات نجاح الاستعادة بشكل صريح كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#66": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة توسعت في المتطلبات وغطت التحسين المستمر بشكل عام لكنها لم تذكر صراحة سجلات النسخ الاحتياطي ونتائج التحقق من اكتمال النسخ كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#65": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر توثيق التغييرات وإجراءات التراجع لكنها لم تذكر تحديدًا سجل المشاكل والدروس المستفادة من اختبارات الاستعادة كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#69": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر سجل حذف الوثائق كدليل رسمي على الحذف، وهو نفس المتطلب الوارد في الإجابة المرجعية دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#71": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية في ضرورة وجود إثبات تنفيذ، لكنها ذكرت معيار DCM.MQ.1 بدلاً من DCM.MQ.2 أو رموز المواصفات الصحيحة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#70": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار (DCM.4.3) وتوضح أدلة إثبات نقل الوثائق للأرشيف دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#72": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة شاملة وتغطي جوانب متعددة من إدارة الوثائق لكنها لم تذكر صراحةً سجل حذف الوثائق من النظام كما ورد في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#73": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر وثائق مرتبطة بالمعيار لكنها لم تذكر سجل صلاحيات الوصول والموافقات بشكل صريح."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#75": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية في توثيق التغيير لكنها لم تذكر أدلة النسخ الاحتياطي والاستعادة المطلوبة صراحة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#76": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية وتغطي متطلبات التحسين المستمر لكنها لم تذكر بشكل صريح سجل الإصدارات وضبط النسخ المعتمدة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#74": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر إجراءات وأدلة تدعم المتابعة المستمرة لإدارة الوثائق لكنها لم تذكر صراحة سياسة الاستبقاء والحذف المعتمدة كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#77": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر المعيار والمتطلب بشكل صحيح لكنها لم تذكر إثبات التنفيذ مثل سجل الأرشفة أو ما يثبت نقل الوثيقة للأرشيف كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#78": {
+  "label": "correct",
+  "reason": "الإجابة المولدة تذكر سجل حذف الوثائق وتستند إلى نفس المعيار وتضيف أدلة داعمة دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#80": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية في دور مؤشرات الأداء لكنها لم تذكر سياسة الاستبقاء والحذف أو رمز المعيار المطلوب."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#83": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة صحيحة من حيث ضرورة إثبات التنفيذ لكنها لم تذكر تحليل الفجوات وخارطة الطريق المعتمدة كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#87": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج (مستوى 5: الريادة) وتفصل الإجراءات دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#85": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة لم تذكر سجل تغييرات الهيكلة أو الموافقات، وركزت فقط على نموذج إدارة البيانات المرجعية والرئيسية، وهو ليس الدليل التشغيلي المطلوب حسب المعيار DAM.MQ.1."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#86": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة توسّعت في الشرح وذكرت تقارير التحسين والمتابعة لكنها لم تذكر صراحة نتائج نقاط التحقق ومراجعات الهيكلة كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#84": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تذكر متطلبات إضافية ومستوى النضج بشكل صحيح لكنها لم تذكر صراحة 'وثيقة الهيكل المستهدف للبيانات' كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#89": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة صحيحة في ذكر الحاجة لمعيار موحد وتستند للوثيقة، لكنها لم تذكر رموز المواصفات (مثل DAM.3.4) أو تشير مباشرة للمعايير الفنية كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#88": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية وتغطي متطلبات التحسين المستمر لكنها لم تذكر صراحة تحليل الفجوات وخارطة الطريق المعتمدة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#90": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر المعيار DAM.MQ.2، لكنها لم تذكر صراحة نماذج البيانات المعتمدة أو عينات من تطبيقها كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#92": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تذكر متطلبات توثيق أوسع مرتبطة بنمذجة البيانات لكنها تغفل ذكر توثيق تدفقات البيانات بين الأنظمة بشكل صريح كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#93": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة لم تذكر نتائج التحقق من توافق النماذج مع النموذج المؤسسي كما في الإجابة المرجعية وركزت على نموذج الحوكمة فقط."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#94": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة استندت إلى معيار DAM.6.1 غير المذكور ضمن رموز مواصفات المعيار DAM.MQ.2 ولم تذكر سجل التغييرات أو رموز المواصفات الصحيحة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#95": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تشرح إجراءات التوثيق بشكل موسع ومتسق مع المرجعية لكنها لم تذكر صراحة نماذج البيانات المعتمدة أو عينات من تطبيقها كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#96": {
+  "label": "partial",
+  "reason": "الإجابة المولدة توسعت في المتطلبات لكنها لم تذكر صراحة المعايير الفنية المعتمدة لتمثيل نماذج البيانات كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#98": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج وتفصّل ما ورد في الإجابة المرجعية دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#97": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة توسعت في التفاصيل وذكرت متطلبات إضافية لكنها لم تذكر بشكل صريح خطة وخارطة طريق تكامل البيانات ومشاركتها كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#99": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة صحيحة في اشتراط إثبات التنفيذ لكنها أغفلت ذكر تحديد الأدوار والمسؤوليات كما ورد في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#100": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية وتفصل عناصر خطة التدريب لكنها لم تذكر صراحة أدلة التنفيذ كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#104": {
+  "label": "partial",
+  "reason": "الإجابة المولدة صحيحة ومتفقة مع المرجعية لكنها لم تذكر رمز المعيار أو رموز المواصفات المطلوبة صراحة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#103": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج وتفصّل آلية التوثيق دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#101": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر تقرير التحسين، لكنها تركز على مستوى النضج ولا تذكر صراحة تقرير مؤشرات الأداء كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#105": {
+  "label": "correct",
+  "reason": "الإجابة المولدة تذكر المتطلب والمعيار ومستوى النضج وتفصل الأدلة المطلوبة دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#107": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلبات والمعايير ومستوى النضج نفسه الوارد في الإجابة المرجعية دون تناقض معها."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#109": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة استندت إلى معيار ومستوى نضج (DSI.8.1) غير مذكور في السؤال أو رموز المواصفات المطلوبة، ولم تذكر أي من رموز المواصفات الصحيحة (DSI.5.1، DSI.6.1، DSI.7.1، DSI.7.2، DSI.7.3) كما هو مطلوب."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#114": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية لكنها لم تذكر توثيق التحسينات المنفذة على الهيكلة وذكرت معياراً ومستوى نضج مختلفين."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#111": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر متطلبات وأدلة إضافية مرتبطة بالمعيار ومستوى النضج الصحيح لكنها تغفل ذكر مخطط هيكلة التكامل وحركة البيانات بشكل صريح كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#110": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تذكر المعيار والمتطلبات ذات الصلة لكنها لم تذكر صراحة أتمتة عملية الطلب والمشاركة كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#113": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة صحيحة في اشتراط إثبات التنفيذ لكنها ذكرت معيار ومستوى نضج (DSI.MQ.1) غير صحيح بدلاً من DSI.MQ.3 أو رموز مواصفاته."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#108": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تركز على القنوات الرسمية لكنها تغفل ذكر التصنيف والضوابط وهو جوهر المتطلب في المعيار DSI.MQ.2."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#115": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية وتذكر المعيار ومستوى النضج، لكنها لم تذكر صراحة توثيق عمليات ETL أو ضوابط نقل وتحويل البيانات كما ورد في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#116": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر المعيار ومستوى النضج لكنها لم تذكر تقييم مخاطر التكامل والمشاركة كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#121": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة توسعت في المتطلبات لكنها لم تذكر بشكل صريح خطة وخارطة الطريق كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#122": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تشرح المتطلب بشكل عام وتذكر وجود وثيقة للعملية لكنها تغفل ذكر تقرير حالة التنفيذ ونسب الإنجاز كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#124": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية وتذكر توثيق سجلات التغيير والقرارات، لكنها تغفل ذكر تقرير مراجعة وتحسين الخطة بشكل صريح."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#118": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تذكر توثيق عمليات التكامل والنقل بشكل عام لكنها لم تذكر تحديداً أدلة تطبيق ضوابط الحماية أثناء النقل كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#117": {
+  "label": "correct",
+  "reason": "الإجابة المولدة تذكر بوضوح أن وجود الوثيقة وحده لا يكفي وتستند إلى المعيار DSI.MQ.4 وتطلب إثبات التنفيذ، بما يتفق مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#126": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج وتفصّل الأدلة المطلوبة دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#128": {
+  "label": "partial",
+  "reason": "الإجابة المولدة توسعت في توثيق العمليات بدورة حياة البيانات لكنها لم تذكر صراحة اتفاقيات مستوى الخدمة المطلوبة في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#125": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة توسعت بشكل صحيح في المتطلبات لكنها لم تذكر رمز المعيار أو رموز المواصفات المطلوبة صراحة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#129": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية وتذكر متطلبات المعيار والمستوى، لكنها لم تذكر صراحةً 'تقرير مراجعة وتحسين العمليات' كأفضل دليل تشغيلي."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#130": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية وتشرح المفهوم بشكل موسع لكنها لم تذكر رمز المعيار أو رموز المواصفات المطلوبة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#132": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر بوضوح ضرورة إثبات التنفيذ وليس الاكتفاء بالوثيقة، وتستشهد بالمعيار RMD.MQ.3 ومستوى النضج الصحيح، بما يتسق مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#134": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية في ذكر مركز البيانات كمصدر موثوق ومستوى النضج، لكنها لم تذكر صراحة أدلة تشغيل الحل أو مزامنة البيانات كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#131": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج نفسه الوارد في الإجابة المرجعية وتفصل في إثبات وجود مركز بيانات موثوق (Data Hub) دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#138": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتوضح الحاجة العملية والفوائد، لكنها لم تذكر صراحة معالجة مشكلة أو دعم القرار كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#137": {
+  "label": "incorrect",
+  "reason": "الإجابة المولدة استشهدت بمعيار BIA.MQ.3 بدلاً من BIA.MQ.1 ولم تذكر قائمة الأولويات والمبادرات التحليلية المطلوبة في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#139": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب (سجل حالات الاستخدام) وتفصّل الخطوات وتستشهد بالمعيار ورموزه ومستوى النضج بشكل صحيح ومتسق مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#143": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية لكنها تضعف من وضوح المتطلب وتعتبر الحصر غير مطلوب بشكل قاطع بينما المرجعية تؤكد استخدام القائمة كدليل."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#140": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية وتوضح ضرورة التنفيذ، لكنها لم تذكر رمز المعيار أو رموز المواصفات المطلوبة صراحة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#145": {
+  "label": "partial",
+  "reason": "الإجابة المولدة صحيحة في ذكر ضرورة إثبات التنفيذ وذكرت المعيار ومستوى النضج، لكنها لم تذكر بشكل صريح نموذج التشغيل المعتمد أو الأدوار والمسؤوليات كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#146": {
+  "label": "partial",
+  "reason": "الإجابة المولدة توسعت في عناصر إضافية ولم تركز بشكل مباشر على خطة القدرات وإدارة الطلب، كما لم تذكر رموز المواصفات المطلوبة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#141": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر بعض عناصر التوثيق مثل الاسم والوصف والأولوية لكنها تغفل توثيق القيمة أو القرار المدعوم بكل حالة استخدام كما هو مطلوب في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#148": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة لم تذكر أدلة تشغيل مركز كفاءات ذكاء الأعمال أو رموز المواصفات الصحيحة، وذكرت معياراً غير ذي صلة (1.1.2) بدلاً من رموز معيار BIA.MQ.3."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#147": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تركز على نموذج التشغيل والأدوار والمسؤوليات لكنها تغفل ذكر أدلة حوكمة التقارير ولوحات المعلومات كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#149": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تذكر توثيق التغيير وتفاصيل إضافية لكنها لم تذكر صراحة تحديث قائمة التقارير ولوحات المعلومات كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#150": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تشرح مفهوم الأدلة الداعمة للتحليلات التنبؤية لكنها لم تذكر ضرورة إثبات الاستخدام الفعلي أو ربط الأدلة بحل أو حالة استخدام كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#153": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة توسعت في عناصر التوثيق لكنها لم تذكر بشكل صريح أدلة استخدام الأدوات من وحدات الأعمال كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#152": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية وتوضح ضرورة إثبات التنفيذ، لكنها تضيف تفاصيل غير مطلوبة حول الجمهور المستهدف والتقارير، ولم تقتصر على ذكر قائمة الأدوات والتقنيات المستخدمة فعليًا فقط."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#151": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر معايير تقييم التقنية الجديدة بشكل عام لكنها تغفل ذكر تقرير نتائج إثبات المفهوم (POC) أو نتائج الاختبارات المرتبطة بالحل كما هو مطلوب في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#154": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تركز على توثيق مؤشرات الأداء ومراقبة فعالية الأدوات لكنها تغفل ذكر خطة أو أدلة تطوير مهارات المستخدمين كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#157": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتوضح الحاجة لتقرير التحسين المستمر، لكنها توسعت بإضافة تفاصيل غير مطلوبة ولم تقتصر على تقرير مراجعة وتحسين الحلول التقنية فقط."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#159": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة تنفي أن توفير التكلفة قيمة من البيانات بينما المرجعية تؤكد أنه قيمة، وهذا تناقض واضح."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#156": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تذكر إجراءات توثيق التغيير بشكل عام لكنها لا تذكر بشكل صريح أدلة تطبيق التحليلات المتقدمة في حالات استخدام فعلية كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#158": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية في عدم وجود إجراء رسمي إلزامي، لكنها أغفلت ذكر المتطلب الأساسي وهو وجود قائمة الأدوات والتقنيات المستخدمة فعليًا."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#160": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة توسعت بشكل صحيح في المتطلبات لكنها لم تذكر بشكل صريح وجود حالة استخدام توضح القيمة المتوقعة والمحققة كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#162": {
+  "label": "partial",
+  "reason": "الإجابة المولدة توسعت وأضافت متطلبات من مستويات نضج أعلى ولم تقتصر على تقرير تنفيذ خطة تحقيق القيمة من البيانات كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#163": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تذكر تقارير مرتبطة بالمعيار وتحقق القيمة لكنها لم تذكر بوضوح مقارنة القيمة الفعلية بالمستهدفة أو التوصيات كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#164": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب (توثيق التحسين المستمر)، وتربطه بالمعيار ومستوى النضج الصحيح، وتضيف تفاصيل داعمة دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#168": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر متطلبات وإجراءات توثيق العمليات لكنها تغفل ذكر أدلة التوعية والتدريب كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#169": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية وتذكر ضرورة إثبات التنفيذ لكنها تركز فقط على تقرير الامتثال السنوي دون ذكر تقرير حالة تنفيذ الخطة بشكل صريح."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#170": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية وتذكر عناصر مطلوبة لكنها لم تذكر صراحة مؤشرات متابعة الأداء كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#171": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب (المراجعات والتحسينات الدورية)، والمعيار ومستوى النضج نفسه دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#165": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر آلية توثيق التغيير (طلب تغيير) لكنها تغفل ذكر توثيق القيمة المتوقعة والمحققة كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#173": {
+  "label": "partial",
+  "reason": "الإجابة المولدة توسعت في الخطوات لكنها لم تذكر بشكل صريح توثيق وصف ومصدر كل مجموعة بيانات كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#172": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر متطلبات إضافية مرتبطة بمستوى نضج أعلى وتفصّل في آليات التحسين والأتمتة لكنها لم تذكر بشكل صريح قائمة مجموعات البيانات المرشحة للنشر مع الأولويات كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#174": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة صحيحة من حيث اشتراط إثبات التنفيذ لكنها لم تذكر تحديدًا سجل تصنيف وترتيب أولوية مجموعات البيانات كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#175": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتغطي متطلبات التوثيق لكنها لم تذكر صراحة أدلة أتمتة عملية تحديد البيانات المفتوحة كما ورد في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#177": {
+  "label": "incorrect",
+  "reason": "الإجابة المولدة تركز فقط على ضوابط الحماية والتصنيف ولا تذكر الأدلة أو البيانات الوصفية أو الصيغ أو السجلات ذات العلاقة المطلوبة حسب المعيار."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#178": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلبات والمعيار ومستوى النضج وتفصّل الأدلة المطلوبة مثل الأدلة الوصفية والصيغ، دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#179": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر ضرورة إثبات التنفيذ وتستند للمعيار بشكل صحيح، لكنها لم تذكر صراحة سجل مجموعات البيانات المفتوحة كدليل إثبات كما ورد في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#187": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة لم تذكر تقارير التدقيق الداخلي كأفضل دليل تشغيلي وبدلاً من ذلك ركزت على الخطة التنفيذية وخارطة الطريق، مما يخالف الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#182": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتغطي المتطلبات بشكل عام لكنها لم تذكر صراحة سجل تحديثات مجموعات البيانات كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#180": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتضيف تفاصيل حول التوثيق لكنها لم تذكر صراحةً توثيق سجل الملاحظات والإجراءات المتخذة عليها كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#183": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة توسعت بشكل زائد وذكرت تقارير ومستويات نضج إضافية لم تُطلب في الإجابة المرجعية، لكنها لم تتناقض معها وذكرت المطلوب الأساسي."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#188": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب (تقرير مراجعة وتحسين الخطة) وتربطه بالمعيار ومستوى النضج بشكل صحيح ومتسق مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#189": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية لكنها أغفلت ذكر الإجراءات المرتبطة بالطلبات كما ورد في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#191": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة صحيحة في اشتراط إثبات التنفيذ وذكرت المعيار، لكنها لم تذكر تحديدًا نموذج الطلب والمعلومات المطلوبة فيه كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#190": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تشرح العمليات والإجراءات بشكل موسع لكنها لم تذكر صراحة سجل الطلبات والردود عليه كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#193": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة توسعت في التفاصيل لكنها لم تذكر صراحة رفع خطة تصنيف البيانات المعتمدة كما في الإجابة المرجعية، بل ركزت على تقرير التنفيذ."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#196": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة توسعت في التفاصيل لكنها لم تذكر صراحةً توثيق تقرير حالة تنفيذ خطة التصنيف كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#192": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر إجراءات توثيق معالجة الطلبات لكنها تغفل ذكر أدلة النشر الاستباقي للمعلومات العامة كما ورد في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#197": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تشرح عناصر خطة التصنيف لكنها لم تذكر مؤشرات متابعة التقدم كدليل تشغيلي كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#194": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تشرح العملية بشكل عام لكنها لم تذكر بشكل صريح قائمة الأولويات أو نطاق التصنيف كما ورد في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#198": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة توسعت في الشرح وذكرت متطلبات إضافية ومستوى النضج لكنها لم تذكر صراحة وجود خطة تصنيف البيانات المعتمدة كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#200": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية وتوضح أدلة التحسين المستمر لكنها لم تذكر صراحة سياسة ومعايير التصنيف أو رمز المعيار."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#201": {
+  "label": "partial",
+  "reason": "الإجابة المولدة صحيحة في الربط بين الـMetadata وتصنيف البيانات لكنها استشهدت بمعيار DC.MQ.1 بدلاً من DC.MQ.3 أو رموز مواصفاته ذات الصلة المذكورة في السؤال."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#199": {
+  "label": "incorrect",
+  "reason": "الإجابة المولدة ذكرت معيارًا خاطئًا (DC.MQ.3 بدل DC.MQ.1) ولم تذكر قائمة الأولويات ونطاق التصنيف كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#203": {
+  "label": "correct",
+  "reason": "الإجابة المولدة تذكر بوضوح ضرورة إثبات تنفيذ مراجعة التصنيف وتستند للمعيار دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#202": {
+  "label": "incorrect",
+  "reason": "الإجابة المولدة لم تذكر رفع عينات من الأداة أو البيانات المصنفة فعلياً كما في المرجعية، وركزت فقط على تحديث الأداة دون تلبية المتطلب الأساسي للمعيار."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#204": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية لكنها أغفلت ذكر توثيق أسباب التعديلات على درجات التصنيف بشكل صريح."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#205": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تذكر تقارير ووثائق إثبات مراجعة التصنيف لكنها لم تذكر تحديداً 'أدلة استخدام أدوات التصنيف الآلي' كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#206": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تشرح المتطلبات بشكل موسع وتذكر المعيار ومستوى النضج، لكنها لم تذكر بشكل صريح تقديم عينات فعلية من البيانات المصنفة كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#207": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة توسعت في التفاصيل لكنها لم تذكر بشكل صريح توثيق البيانات الوصفية المرتبطة بالتصنيف كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#208": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب (تقرير التحسين المستمر)، وتفصّل محتواه، وتربطه بمستوى النضج والمعيار دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#210": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية وتغطي المتطلب لكنها لم تذكر بشكل صريح سجل تعديلات درجات التصنيف وأسبابها كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#212": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تركز على مؤشرات الأداء وتقاريرها لكنها تغفل ذكر العينات الفعلية من البيانات المصنفة كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#215": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج نفسه وتفصل في الأدلة المطلوبة دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#217": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تذكر المراجعة والتحسين لكنها تغفل توثيق مؤشرات أداء الخصوصية والقيم الفعلية مقابل المستهدفة كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#218": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة ذكرت معياراً مختلفاً (DG.1.3) ولم تذكر أي رمز من رموز معيار PDP.MQ.1 أو مواصفاته، وتخالف الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#219": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج وتفصّل خطوات المراجعة والتحسين المستمر بما يتسق مع الإجابة المرجعية دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#222": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار بشكل صحيح لكنها لم تذكر مؤشرات الأداء والقيم الفعلية مقابل المستهدفة كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#220": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتغطي متطلبات التوثيق وإدارة التغيير لكنها لم تذكر خطة وخارطة الطريق بشكل صريح كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#214": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية وتذكر متطلبات وأدلة تطبيق الخطة لكنها توسعت بإضافة تفاصيل ومستندات لم ترد في المرجعية ولم تذكر رمز المعيار أو المواصفات صراحة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#223": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتغطي عناصر التنفيذ والتقييم لكنها لم تذكر صراحة تقرير المراجعة والتحسين كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#224": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج وتفصّل آلية إثبات التطبيق دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#225": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج بشكل صحيح ومتسقة مع الإجابة المرجعية دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#228": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة تكتفي بخطاب عدم حدوث تسرب ولا تذكر ضرورة إثبات وجود العملية والجاهزية كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#227": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر وجود وثيقة إجراءات، لكنها تضيف تفاصيل عن الإخطار خلال 72 ساعة ومستوى النضج دون ذكر رموز المواصفات المطلوبة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#232": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر إدارة التغيير والتوثيق، لكنها لم تذكر صراحة تقييمات مخاطر الخصوصية المنفذة كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#231": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر إدارة الموافقات وحقوق أصحاب البيانات وتفصّل في آليات المتابعة المستمرة بما يتسق مع المعيار والمواصفات المطلوبة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#235": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر متطلبات ومعايير ذات صلة وتوضح أن الحماية ليست شكلية، لكنها لم تذكر تحديداً سجل الإصدارات والتحديثات لسياسات الخصوصية كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#236": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة لم تذكر سجل حماية البيانات الشخصية أو سجلات الامتثال ولم تشر لأي من رموز مواصفات المعيار PDP.MQ.2 المطلوبة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#229": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة توسعت في التفاصيل لكنها لم تذكر صراحة سجل حماية البيانات الشخصية، وذكرت مستوى نضج ومعيار غير صحيح (1.1 من مستوى 1) بدلاً من رموز مواصفات المعيار PDP.MQ.2."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#237": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية في إثبات الحماية عبر المؤشرات لكنها لم تذكر عملية موثقة أو إجراءات التعامل مع تسرب البيانات كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#238": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة ذكرت إدارة الموافقات وحقوق أصحاب البيانات وسجلاتها، وغطت المتطلبات ذات الصلة بالمعيار دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#240": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتوضح كيفية عرض الحالة، لكنها لم تذكر بشكل صريح أدلة نشر إجراءات الخصوصية والتواصل بها كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#239": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تذكر توثيق المسؤوليات لكنها تغفل ذكر تقييمات مخاطر الخصوصية المنفذة كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#241": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تشرح الفرق بشكل عام لكنها لم تذكر تقارير المراجعة والتدقيق والإجراءات التصحيحية كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#244": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر متطلبات تحليل الفجوات والسياسات بشكل مفصل ومتسق مع المعيار، لكنها لم تذكر صراحة وجود عملية موثقة للتعامل مع تسرب البيانات كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#243": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتوضح آليات المتابعة لكنها لم تذكر صراحة سجل حماية البيانات الشخصية وسجلات الامتثال كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#242": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية في اعتبار الأتمتة دليلاً داعماً لكنها لم تذكر سجل الإصدارات والتحديثات أو رموز المواصفات المطلوبة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#246": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر متطلبات إثبات الاعتماد والتحديث بشكل مفصل وتستند للمعيار، لكنها لم تذكر بشكل صريح أدلة نشر إجراءات الخصوصية والتواصل بها كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#245": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر إمكانية استخدام المحاضر كدليل وتستشهد بمستوى النضج، لكنها لا تذكر سجلات إدارة الموافقات وحقوق أصحاب البيانات كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#247": {
+  "label": "partial",
+  "reason": "الإجابة المولدة توسعت في الشرح وذكرت متطلبات إضافية لكنها لم تذكر صراحة تقارير المراجعة والتدقيق والإجراءات التصحيحية كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#251": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلبات الأساسية (تقرير حالة التنفيذ، نسب الإنجاز، الأدلة الداعمة) وتفصّلها دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#254": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية وتذكر المتطلبات والتقارير والمؤشرات، لكنها توسعت في التفاصيل ولم تذكر صراحةً التحسينات المنفذة أو نتائج المراجعات بشكل مباشر كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#256": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر جميع المتطلبات والمعيار ومستوى النضج بشكل متسق مع الإجابة المرجعية وبدون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#252": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة ذكرت معيار DQ.MQ.2 بدلاً من DQ.MQ.1 ولم تذكر رمز المواصفة DQ.1.2 المطلوب حسب السؤال."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#255": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة ذكرت جميع الأبعاد المطلوبة وذكرت المعيار ومستوى النضج بشكل صحيح دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#257": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تشرح مفهوم تحليل السبب الجذري بشكل متسق مع الإجابة المرجعية وتغطي المتطلب دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#258": {
+  "label": "partial",
+  "reason": "الإجابة متسقة مع المرجعية وتذكر ضرورة تقييم الأثر وتربطه بالمعيار، لكنها لم تذكر تحديد أولوية وخطة المعالجة كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#260": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تشرح مفهوم الـThreshold بشكل صحيح ومتسق مع الإجابة المرجعية وتذكر التنبيه والتصعيد دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#261": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج بشكل صحيح ومتسق مع الإجابة المرجعية دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#263": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة صحيحة ومتسقة مع المرجعية لكنها لم تذكر التحليل الإحصائي بشكل صريح كما ورد في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#265": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة استندت إلى المعيار DQ.4.2 وهو غير مذكور ضمن رموز مواصفات المعيار DQ.MQ.2 المطلوبة في السؤال."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#262": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر إجراءات توثيق ورصد التأخير لكنها تغفل ذكر إجراء التصعيد المحدد في الـSLA كما ورد في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#266": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر عناصر المراقبة لكنها لم تذكر مؤشرات الأداء ونتائج القياس بشكل صريح."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#267": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج نفسه كما في الإجابة المرجعية دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#268": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تغطي جميع العناصر المطلوبة في الإجابة المرجعية دون تناقض وتذكر المتطلبات والمعيار بشكل صحيح."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#271": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج بشكل صحيح ومتسقة مع الإجابة المرجعية دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#273": {
+  "label": "correct",
+  "reason": "الإجابة المولدة تذكر المتطلب والمعيار ومستوى النضج وتفاصيل مطابقة للإجابة المرجعية دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#269": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر المتطلب والمعيار، لكنها لم تذكر تحديث قيم العتبات عند الحاجة كما ورد في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#272": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج بشكل صحيح ومتسقة مع الإجابة المرجعية دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#274": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية وتضيف تفاصيل مفيدة لكنها لم تذكر رمز المعيار أو المواصفات المطلوبة صراحة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#270": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة شاملة ومتسقة مع المرجعية وتزيد عليها بعض العناصر، لكنها لم تذكر جميع العناصر المرجعية بدقة (مثل الحالة)، ولم تذكر رمز المعيار أو المواصفات المطلوبة صراحة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#275": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج وتفصّل ما ورد في الإجابة المرجعية دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#276": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة صحيحة في المتطلب لكنها تذكر مستوى نضج (Level 3) غير مذكور في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#277": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية لكنها أضافت ذكر مستوى النضج (المستوى 1) وهو غير مذكور في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#279": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية لكنها أضافت متطلباً غير مذكور (تقرير المعايير) ولم تقتصر على تقرير يوضح البيانات الوصفية وتعريفاتها فقط."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#280": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية وتذكر المتطلب الأساسي لكنها توسعت بإضافة تفاصيل غير مطلوبة ولم تقتصر على ما ورد في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#278": {
+  "label": "partial",
+  "reason": "الإجابة المولدة صحيحة في ذكر الدليل لكنها أضافت تفاصيل عن المستويات والمعيار غير مطلوبة في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#284": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج وتفصل في محتوى التقرير دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#282": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة صحيحة في المضمون لكنها توسعت بإضافة تفاصيل غير مطلوبة ولم تذكر بوضوح تتبع التعريفات كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#286": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تذكر أدلة إضافية متسقة مع الحوكمة لكنها تغفل ذكر الاستراتيجية وخطة التنفيذ وقرار الاعتماد بشكل صريح كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#287": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتغطي المتطلبات العامة والهيكل التنظيمي وتعيين الأدوار، لكنها لم تذكر صراحة قرارات التعيين أو قرار تأسيس المكتب كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#288": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة توسعت في العمليات والتقارير لكنها لم تذكر بشكل صريح توثيق البيانات داخل دليل أو فهرس رسمي كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#290": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية لكنها تركز على مستوى النضج 1 فقط ولا تذكر بوضوح الحاجة إلى أداة معتمدة أو نظام مخصص كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#291": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلبات الأساسية (الأنشطة، الموارد، الجدول الزمني)، وتوضح المعيار ومستوى النضج بشكل صحيح دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#293": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تشرح التحليلات التنبؤية بشكل موسع لكنها تغفل ذكر دعم اتخاذ القرار كما ورد في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#292": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع الإجابة المرجعية وتغطي الأدلة المطلوبة لكنها تذكر معايير ومستوى نضج غير صحيحين ولم تذكر رمز المعيار DQ.1.2 المطلوب."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#297": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر أدلة صحيحة لكنها لم تذكر بشكل صريح بعض الأدلة المرجعية مثل واجهات API وتقارير التكامل."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#294": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تشرح مفهوم نشر البيانات المفتوحة بشكل عام لكنها لم تذكر شرط الإتاحة عبر منصة البيانات المفتوحة كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#295": {
+  "label": "partial",
+  "reason": "الإجابة المولدة ذكرت أنواع الأدلة بشكل عام لكنها أغفلت ذكر روابط مجموعات البيانات المنشورة وسجل طلبات البيانات المفتوحة بشكل صريح كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#298": {
+  "label": "incorrect",
+  "reason": "الإجابة المولدة تعتبر إرسال البيانات عبر البريد الإلكتروني مشاركة بيانات، بينما المرجعية تنص أن المشاركة المعتمدة فقط عبر قنوات التكامل الرسمية حسب المعيار DSI.MQ.2."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#300": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية وتغطي السياسات والضوابط وصلاحيات الوصول، لكنها لم تذكر تقارير التدقيق الأمني بشكل صريح."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#302": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تشرح مفهوم دورة حياة البيانات وتذكر جميع المراحل الأساسية المذكورة في الإجابة المرجعية دون تناقض مع المعيار DO.MQ.1."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#304": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة أدرجت جميع المنصات المرجعية وزادت عليها منصات غير مذكورة في الإجابة المرجعية، لكنها لم تتناقض مع المطلوب."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#301": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تذكر بعض الأدلة الداعمة لأمن البيانات لكنها تغفل ذكر سياسات الأمن وسجلات الدخول وتقارير الاختراق أو المخاطر كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#305": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تركز على تطبيق دليل البيانات وتعبئة البيانات الوصفية والتدريب، لكنها تغفل ذكر الأدلة المباشرة مثل تقارير الأداء ولوحات المؤشرات ومحاضر الاجتماعات التحليلية المذكورة في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#306": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية في ذكر حالات الاستخدام وتوثيقها لكنها أغفلت ذكر المشاريع التحليلية ونماذج الذكاء الاصطناعي أو التنبؤ."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#303": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر عناصر العدالة والشفافية وحماية الخصوصية، لكنها تركز على الذكاء الاصطناعي والتحليلات المتقدمة وتغفل ذكر الأمان وعدم التمييز بشكل صريح."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#307": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتوضح الحاجة لأكثر من تقرير وتفاصيل داعمة، لكنها لم تذكر بوضوح شرط الاستخدام المستمر للمخرجات كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#308": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تشرح العلاقة بشكل عام لكنها لم تذكر المتطلب الأساسي للمعيار BIA.MQ.1 وهو ضرورة أن يكون استخدام الذكاء الاصطناعي مبنياً على بيانات محكومة وآمنة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#309": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية لكنها لم تذكر الأدلة المحددة مثل السياسات أو النماذج أو تقارير المخاطر."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#312": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تصف العمليات ولا تذكر الأدلة الملموسة مثل نظام التذاكر أو سجل الطلبات أو تقارير زمن الاستجابة كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#314": {
+  "label": "incorrect",
+  "reason": "الإجابة المولدة لم تذكر الأدلة المطلوبة مثل تقارير زمن الاستجابة أو سجلات الموافقات والتسليم، وادعت عدم وجود أدلة في الوثيقة، مما يناقض الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#313": {
+  "label": "correct",
+  "reason": "الإجابة المولدة تذكر مستوى النضج الصحيح وتشرح أن الإدارة منظمة ومقاسة وتتحسن باستمرار مع ذكر الحوكمة والتحسين المستمر، دون تناقض مع المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#311": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تشرح العملية بشكل عام وتركز على الحوكمة والامتثال لكنها تغفل ذكر وجود نظام أو سجل يوضح تفاصيل الطلبات كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#310": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تذكر وسائل إثبات توفر البيانات داخل الجهة بشكل موسع ومتسق مع المرجعية لكنها لم تذكر بشكل صريح بوابة البيانات الداخلية وصلاحيات الوصول."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#316": {
+  "label": "partial",
+  "reason": "الإجابة متسقة مع المرجعية وتذكر المعيار، لكنها لم تذكر ضرورة وجود أدلة على التطبيق كما ورد في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#318": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتشرح العلاقة بشكل أوسع لكنها لم تذكر صراحة ضرورة قابلية استرجاع البيانات كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#315": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية وتضيف تفاصيل مفيدة لكنها توسعت خارج المطلوب ولم تذكر رمز المعيار أو المواصفات صراحة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#317": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تشرح مفهوم التوثيق بشكل عام لكنها لم تذكر بشكل صريح عناصر التوثيق المطلوبة مثل مصدر البيانات ومالكها وتعريفها وطريقة استخدامها كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#323": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تركز فقط على إثبات الاعتماد وليس التطبيق الفعلي كما في الإجابة المرجعية التي تذكر تقارير التنفيذ أو سجلات الاستخدام."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#324": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية لكنها لم تذكر بوضوح شرط أن الصور يجب أن توضّح التطبيق الفعلي كما ورد في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#327": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة تناقض الإجابة المرجعية حيث حصرت المسؤولية في فريق واحد بينما المعيار يؤكد أنها مسؤولية مشتركة (DG.4.1)."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#329": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تذكر الاهتمام بالتحسن لكنها تغفل ذكر وجود خطط تطوير كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#322": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة تناقض المرجعية حيث تنفي الحاجة لأكثر من دليل لكل مجال، بينما المرجعية توضح أن بعض المجالات تتطلب أكثر من دليل حسب متطلبات المعيار DG.MQ.1."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#335": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر أن مشاركة البيانات داخليًا تُحتسب وتوضح أنها ضمن معايير المستوى 2 من مؤشر نضيء، مع الإشارة إلى النماذج والاتفاقيات المطلوبة، دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#337": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية لكنها لم تذكر بوضوح أن الذكاء الاصطناعي غير لازم بل يعزز النضج، وركزت على حالات الاستخدام دون توضيح المتطلب بشكل مباشر."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#338": {
+  "label": "incorrect",
+  "reason": "الإجابة المولدة ذكرت معيار DQ.MQ.2 بدلاً من DG.MQ.4 أو رموز مواصفاته، ولم تذكر التنظيم أو السياسات أو الموظفين بشكل صريح كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#342": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة لم تجب عن السؤال ولم تذكر المتطلب أو المعيار، وتناقض الإجابة المرجعية التي تؤكد أن الاستخدام الفعلي هو الأساس."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#345": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تركز على وجود سياسة نمذجة البيانات ولا تذكر بشكل صريح وثائق النماذج أو الرسومات أو قرارات الاعتماد المطلوبة لإثبات وجود نماذج بيانات معتمدة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#339": {
+  "label": "incorrect",
+  "reason": "الإجابة المولدة استندت إلى معيار ورمز مختلف (RMD.MQ.3) وليس DG.MQ.3 أو رموز مواصفاته، ولم تذكر أي من رموز المواصفات المطلوبة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#346": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية لكنها تخلط قليلاً في وصف النموذج المنطقي وتغفل توضيح أنه مجرد تماماً عن تفاصيل التخزين."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#350": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تشرح تدفقات البيانات بشكل عام وتذكر بعض العمليات، لكنها تغفل توثيق المسار الكامل والتحولات كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#347": {
+  "label": "partial",
+  "reason": "الإجابة تذكر أهمية استخدام الأدوات المتخصصة وتستند للمعيار، لكنها لم تذكر إمكانية الاكتفاء بالتوثيق الواضح حتى بأدوات بسيطة كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#348": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع الإجابة المرجعية وتغطي خطة الهيكلة ونماذج البيانات لكنها لم تذكر صراحة تقارير مراجعة النماذج."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#351": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية لكنها لم تذكر صراحة أن المعلومات المقصودة هي الحكومية وغير السرية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#352": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلبات والإجراءات بالتفصيل وتستند إلى نفس المعيار ومستوى النضج دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#359": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تركز على إجراءات الاستبقاء والحذف دون ذكر صريح لصلاحيات الوصول أو النسخ الاحتياطي أو سجلات التدقيق المطلوبة في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#356": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة شاملة وتذكر المتطلبات والمعيار (DCM.MQ.2) ورموز المواصفات ذات الصلة، وتغطي جميع الجوانب المذكورة في الإجابة المرجعية دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#353": {
+  "label": "partial",
+  "reason": "الإجابة المولدة ذكرت بعض الأدلة الإجرائية والتنظيمية لكنها أغفلت ذكر سجل الطلبات وتقارير الاستجابة المطلوبة في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#360": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة خلطت بين تعريف البيانات المرجعية والرئيسية ولم تذكر أمثلة صحيحة أو توضح الفرق كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#354": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر متطلبات التوثيق والتقارير حسب المعيار لكنها لم توضح الحالات التي يجوز فيها الرفض كما ورد في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#355": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة توسّعت في الشرح وغطت بعض الجوانب الإجرائية لكنها لم تذكر بشكل صريح تسهيل الوصول والاسترجاع كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#361": {
+  "label": "correct",
+  "reason": "الإجابة المولدة تذكر المتطلبات الأساسية (مركز بيانات رئيسية، تقارير التزامن، سجلات التحديث) وتستند للمعيار الصحيح وتفصل الأدلة المطلوبة دون تناقض مع المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#364": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تركز فقط على سجل تصنيف البيانات وتفاصيله، لكنها تغفل ذكر سياسة التصنيف وتقارير المراجعة المذكورة في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#366": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتغطي إدارة البيانات والتخزين والتشغيل، لكنها لم تذكر النسخ الاحتياطي والاسترجاع بشكل صريح."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#367": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر المعيار ومستوى النضج، لكنها تضيف أدلة غير مطلوبة مثل وثيقة التصميم الفني ونموذج طلب التغيير وتغفل ذكر سجلات الحوادث صراحة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#368": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تشرح تحقيق القيمة من البيانات بشكل متسق مع المرجعية وتذكر الفوائد مثل زيادة الإيرادات أو تقليل التكاليف دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#365": {
+  "label": "incorrect",
+  "reason": "الإجابة المولدة لم تذكر مستويات تصنيف البيانات (عام، داخلي، سري، سري للغاية) بل تحدثت عن مستوى نضج وخطة التصنيف فقط."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#363": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تشرح مفهوم التصنيف وأهميته لكنها لم تذكر صراحة تصنيف البيانات حسب حساسيتها أو مستوى الحماية المطلوب كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#362": {
+  "label": "partial",
+  "reason": "الإجابة المولدة أوردت أدلة تفصيلية مرتبطة بإدارة البيانات المرجعية لكنها لم تذكر بشكل صريح (قائمة البيانات المرجعية، إجراءات التحديث، تقارير الجودة) كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#370": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية وتضيف أدلة أخرى لكنها أغفلت ذكر شهادات المستفيدين تحديداً."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#373": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر تقارير وسجلات مرتبطة بالمتابعة لكنها تغفل بشكل صريح ذكر إحصائيات التحميل وملاحظات المستخدمين كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#372": {
+  "label": "correct",
+  "reason": "الإجابة المولدة تذكر الصيغ القابلة للقراءة آليًا مثل CSV وJSON وتوضح الهدف منها بما يتسق مع الإجابة المرجعية ومعايير OD.3.3 وOD.3.5."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#374": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتوضح الفرق بشكل عام لكنها تذكر تفاصيل زائدة وغير دقيقة أحياناً وتحتوي على تكرار وإطالة غير ضرورية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|HUMAN#375": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تركز فقط على تقارير التحديث ولا تذكر سجل التحديثات أو إحصائيات الاستخدام كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#2": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر متطلبات عامة للسياسات لكنها لم تذكر تحديدًا إعداد وثيقة تحليل الفجوات كما هو مطلوب في مستوى البناء حسب المعيار DG.MQ.2."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#1": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلبات والمعيار ومستوى النضج بشكل متسق مع الإجابة المرجعية دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#3": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة ذكرت الأدوار المطلوبة ومستوى النضج بشكل صحيح لكنها أغفلت ذكر تأسيس مكتب إدارة البيانات كمتطلب أساسي."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#6": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر التحسين المستمر والتقارير، لكنها تغفل ذكر تطوير التصنيفات أو التوصيف المعرفي أو التمثيلات الدلالية بشكل صريح."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#7": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر جميع أبعاد جودة البيانات المطلوبة وتحدد مستوى النضج الثاني دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#11": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية لكنها أغفلت متطلبات محددة مثل الإتلاف المادي والحذف الآمن وصلاحيات الوصول ونشر البيانات الوصفية، ولم تذكر رموز المواصفات المطلوبة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#12": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتغطي مراجعة وتحسين الأداة والممارسات، لكنها لم تذكر رمز المعيار (DCM.MQ.3) أو أحد رموز المواصفات صراحة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#8": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر مراقبة الجودة والتقارير ومؤشرات الأداء، لكنها تكرر بعض العناصر وتغفل ذكر تتبع التوجهات (Trends) بشكل صريح."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#13": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر متطلبات مستوى النضج الثاني (التعريف) في مجال النمذجة وهيكلة البيانات بشكل مفصل ومتسق مع الإجابة المرجعية، وتشير إلى تطوير خط الأساس وخارطة الطريق وتحليل الوضع الحالي والمستهدف دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#14": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تغطي جميع المتطلبات الأساسية لممارسات مستوى التفعيل (المستوى 3) في مجال النمذجة وهيكلة البيانات لتدفق البيانات، وتذكر المعيار والمواصفات ذات الصلة دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#15": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج نفسه وتوضح دور التقييم المبدئي دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#16": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة صحيحة في ذكر القنوات المعتمدة والمستوى والمعيار، لكنها أضافت قناة (سوق البيانات DMP) غير مذكورة في الإجابة المرجعية، مما قد يسبب لبساً حول القنوات المعتمدة فعلاً في هذا المستوى."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#18": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر خطة مطورة ومعتمدة، لكنها توسعت بإدراج تفاصيل ومتطلبات إضافية لم تُذكر في المرجعية، ولم تقتصر على المطلوب تحديداً."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#19": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلبات الأساسية (الإنشاء، التعديل، الأرشفة، SLAs) وتستند إلى المعيار ومستوى النضج الصحيح مع تفاصيل إضافية لا تتعارض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#21": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر الأدوار المطلوبة وتفصيلها لكنها لم تذكر رمز المعيار (BIA.MQ.1) أو رموز المواصفات صراحة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#22": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج بشكل صحيح، لكنها تغفل توثيق الحالات في محفظة الاستخدام وتفاصيل العائد على الاستثمار المتوقع."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#23": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة تنفي ذكر التقنيات المحددة رغم أنها مذكورة بوضوح في الإجابة المرجعية، مما يناقض المطلوب."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#20": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتغطي معظم المتطلبات، لكنها أغفلت ذكر مسارات تدفق البيانات بين المصادر والمركز والتطبيقات المستهلكة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#24": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية في ذكر خطة وقائمة حالات الاستخدام وتوثيقها، لكنها أغفلت ذكر تقدير فترة الاسترداد والعائد على الاستثمار والأدوار الوظيفية الداعمة، ولم تذكر رمز المعيار أو مواصفاته."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#25": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع الإجابة المرجعية لكنها أغفلت ذكر تفاصيل آليات الابتكار أو التحسين، ووثائق مراجعات التسعير ونماذج احتساب الرسوم، والنماذج الجديدة أو المبتكرة، وتوصيات التحسين بناءً على نتائج الابتكار والمراجعات."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#26": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة لم تذكر رمز المعيار (OD.MQ.1) أو رموز المواصفات المرتبطة به كما ورد في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#29": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة ذكرت الأنشطة والموارد والميزانية لكنها أغفلت ذكر دورات التدريب وحملات التوعية المطلوبة في خارطة الطريق حسب المعيار."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#27": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار (OD.3.2) ومستوى النضج نفسه وتفصل في خطوات التقييم دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#30": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة ذكرت وجود عمليات معرفة للاستئناف والرفض لكنها أغفلت ذكر توثيق العمليات وتوفير دليل الأسئلة الشائعة كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#31": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تشير إلى وجود ضوابط في مستوى النضج الثاني لكنها لم توضح أن الضوابط يجب أن تُعرّف وتحدد لكل مجموعة وسجل، كما أغفلت ذكر التوافق مع معايير مكتب إدارة البيانات الوطنية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#32": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر دور أداة دليل البيانات في التصنيف، لكنها لم تذكر بوضوح متطلبات إرفاق تقرير أو دليل استخدام الأداة في جرد البيانات كما ورد في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#10": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلبات والإجراءات التشغيلية القياسية ومستوى النضج والمعيار بشكل متسق مع الإجابة المرجعية دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#34": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر المتطلب العام ومستوى النضج لكنها تغفل ذكر الحقوق المحددة التي يجب إدارة عملياتها كما وردت في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#33": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتغطي أهمية التقييم المبدئي، لكنها لم تذكر رمز المعيار (PDP.MQ.1) أو رموز المواصفات صراحة كما هو مطلوب."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#35": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلبات والمعيار ومستوى النضج نفسه الوارد في الإجابة المرجعية مع تفاصيل إضافية دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#42": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج نفسه وتفصل في معايير الجودة دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#37": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر متطلبات مرتبطة بتقارير نقاط التحقق وتستشهد بمعيار صحيح، لكنها تركز فقط على DAM.5.2 وتتجاهل جانب مراجعة الهيكل بانتظام ضمن دورة حياة تطوير البرمجيات كما ورد في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#40": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر وثيقة تطوير وصيانة الطبقة الدلالية المطلوبة وتفصّل الأدلة بشكل موسع لكنها تتجاوز المطلوب وتضيف عناصر ليست منصوصة في المرجع، دون ذكر واضح للمعيار أو رموزه."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#44": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية وتذكر المتطلب والمعيار ومستوى النضج، لكنها تكرر الأدلة بصيغ مختلفة وتضيف تفاصيل لم تُذكر في المرجعية دون تعارض جوهري."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#45": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلبات والمعيار ومستوى النضج نفسه كما في الإجابة المرجعية دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#36": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة استشهدت بمعيار (DO.8.3) غير ذي صلة ولم تذكر المعيار الصحيح (DO.MQ.2) أو المواصفة (DO.3.4) المتعلقة بإدارة إصدارات نظم إدارة قواعد البيانات."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#51": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية لكنها لم تذكر رمز المعيار (DG.MQ.1) أو رموز المواصفات ذات الصلة بشكل صريح."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#49": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة ذكرت حقول البيانات الوصفية للأعمال فقط وتجاهلت الإشارة إلى الحقول الإضافية المطلوبة حسب متطلبات الجهة والمتطلبات النظامية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#50": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر دور المستخدمين الخبراء في التدريب والدعم، لكنها تغفل ذكر خطة التواصل بينهم وبين المستخدمين الآخرين كما ورد في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#48": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر جميع الخطط الفرعية المطلوبة وتحدد مستوى النضج الثاني وتستند إلى المعيار الصحيح دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#46": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلبات نفسها المتعلقة بتحليل الفجوات في مستوى النضج الأول وتشمل تحليل المعايير والمتطلبات الداخلية والتوصيات، دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#52": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة ذكرت جميع العناصر المطلوبة وذكرت المعيار ومستوى النضج بشكل صحيح ومتسق مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#53": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر جميع المتطلبات والمعيار ومستوى النضج بشكل متسق مع الإجابة المرجعية دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#54": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر دور الميثاق وقرار التشكيل، لكنها لم تذكر الإشراف على الاستراتيجية أو تفعيل الأدوار الوظيفية بشكل صريح."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#55": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر جميع المتطلبات الأساسية للهيكل التنظيمي في المستوى الثالث وفق المعيار DG.MQ.3 دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#59": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية لكنها أغفلت ذكر معلومات البائع والإصدار والمواصفات الفنية للأداة كما هو مطلوب في المعيار."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#57": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج نفسه وتفصل الممارسات المطلوبة دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#62": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تشرح دور اتفاقيات مستوى الخدمة بشكل عام في المستوى الرابع لكنها تغفل ذكر مراقبة عتبات جودة البيانات (DQ Threshold Values) وربطها المباشر بالمعيار (DQ.MQ.2) أو رموز المواصفات ذات الصلة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#64": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر بعض الممارسات المتعلقة بجودة البيانات لكنها لم تذكر بوضوح رفع ونشر معايير وتعريفات البيانات على فهرس البيانات الوطني كما هو مطلوب في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#60": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر الدروس التقديمية والمتقدمة والتدريب العملي، لكنها توسعت بإضافة عناصر لم تُذكر في المرجعية ولم توضح صراحة أن كل ذلك مطلوب تحديداً في مستوى النضج الثاني."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#65": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة ذكرت جميع السياسات المطلوبة ومستوى النضج والمعيار بشكل متسق مع الإجابة المرجعية دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#66": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة ذكرت تحديد الأدوار ومستويات الدعم لكنها أغفلت توثيق الإجراءات الموحدة (SOPs) ولم تذكر رمز المعيار."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#70": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة ذكرت رمز معيار خاطئ (DCM.MQ.2 بدلاً من DCM.MQ.3) رغم صحة المتطلبات المذكورة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#67": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية في ذكر مراقبة العمليات وتقديم تقارير بمؤشرات الأداء، لكنها توسعت في تفاصيل غير مطلوبة ولم تذكر خطة الاسترداد من الكوارث (DR) بشكل صريح كما في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#69": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر جميع العمليات المطلوبة وتربطها بالمعايير الصحيحة وتحدد مستوى النضج بشكل صحيح دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#73": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلبات والمعيار ومستوى النضج نفسه مع تفاصيل إضافية دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#72": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر المتطلبات الأساسية والمواصفة DAM.3.4، لكنها تضيف متطلبات إجرائية (الأدوار والمسؤوليات) غير مذكورة في المرجعية وتغفل ذكر إطار NIST كمثال."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#74": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة ذكرت عمليات الترحيل (ETL وELT) بشكل صحيح لكنها أغفلت شرط تقييم المخاطر لمجموعات البيانات كما ورد في المعيار DSI.4.1."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#71": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر مخرجات تحليل الفجوة وخارطة الطريق، لكنها لم تذكر رمز المعيار أو المواصفة (DAM.3.3) صراحة كما هو مطلوب."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#75": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر عناصر تفصيلية مرتبطة بمراقبة استخدام مركز البيانات وتستوفي جوهر المتطلب لكنها لم تذكر رمز المعيار (RMD.MQ.3) أو رموز المواصفات صراحة كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#78": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية في وصف غياب القدرات والوثائق، لكنها لم تذكر المعيار (MCM.MQ.1) أو رموز المواصفات المطلوبة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#77": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر الأدلة المطلوبة ومستوى النضج والمعيار بشكل صحيح ومتسق مع الإجابة المرجعية دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#76": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر المعيار والمستوى الصحيحين، لكنها توسعت بإضافة تفاصيل غير مطلوبة ولم تذكر تطوير المبادئ التوجيهية أو اعتماد قرار الاستراتيجية بشكل صريح."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#80": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر ممارسات ومستويات نضج مرتبطة بجودة البيانات لكنها لم تذكر رموز المعايير (مثل DQ.MQ.1) المطلوبة صراحة في السؤال."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#81": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج نفسه الوارد في الإجابة المرجعية دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#83": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتغطي ممارسات النسخ الاحتياطي، لكنها تغفل ذكر خطة استمرارية الأعمال (BCP) وتحديد أهداف RTO وRPO كما ورد في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#79": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر جميع المكونات المطلوبة للهيكل المستهدف للبيانات الوصفية في مستوى 'التعريف' وتستند إلى المعيار الصحيح دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#86": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج نفسه وتفصل عناصر تقرير المراقبة دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#88": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتغطي معظم المتطلبات، لكنها لم تذكر صراحة سياسات وقواعد مشاركة البيانات داخل وخارج الجهة كما ورد في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#85": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر الهدف بشكل عام ومستويات النضج لكنها تغفل ذكر خطة إدارة الوثائق والمحتوى وخطة الرقمنة أو رموز المعيار المطلوبة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#84": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر الأدلة المطلوبة، لكنها تضيف متطلبات غير مذكورة في المرجعية مثل تقرير التدريب وأدوار المسؤوليات، ما قد يشتت عن المطلوب تحديداً للمستوى الثالث."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#91": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة ذكرت التصنيف والترتيب لكنها أغفلت تصنيف البيانات إلى 'داخلية' أو 'خارجية' كما ورد في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#90": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلبات الأساسية للمعيار RMD.MQ.3 ومستوى التفعيل وتوضح دور مركز البيانات كمصدر موثوق مع الإشارة للمرونة ودعم مصادر جديدة دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#93": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر متطلبات عامة لإثبات التفعيل لكنها تغفل الأدلة التفصيلية المحددة مثل قائمة المستخدمين، الهيكلة، ووثائق المشاريع والنماذج."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#89": {
+  "label": "partial",
+  "reason": "الإجابة المولدة تذكر المنهجيات المتقدمة بشكل صحيح لكنها لم تذكر مراجعة وتحسين هيكل التكامل بانتظام كما في الإجابة المرجعية، كما استخدمت رمز معيار غير صحيح (1.1.5) بدلاً من DSI.MQ.3 أو رموز مواصفاته."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#96": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر المتطلب بشكل صحيح لكنها لم تذكر رمز المعيار (OD.MQ.1) أو رموز المواصفات ذات الصلة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#95": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تغطي متطلبات ومعايير DVR.MQ.1 بشكل مفصل لكنها تغفل ذكر DVR.MQ.2 المتعلق بتنفيذ ممارسات تحقيق الإيرادات من البيانات."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#94": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر المعيار ومستوى النضج بشكل صحيح لكنها تغفل تفاصيل احتساب التكلفة الإجمالية ومكوناتها كما وردت في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#97": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية لكنها لم تذكر صراحة غياب خطة البيانات المفتوحة كما ورد في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|GEMINI#98": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر معظم المتطلبات، لكنها أغفلت ذكر التقارير السنوية والقوائم المالية والإحصاءات العامة، وأضافت عناصر لم ترد في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#1": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية في ذكر الحاجة لوثيقة توضح العمليات الحالية، لكنها تركز على البيانات الوصفية وتذكر معياراً آخر (MCM.MQ.3) بدلاً من DG.MQ.1."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#2": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة ذكرت جميع المتطلبات الأساسية بشكل مطابق تقريباً للإجابة المرجعية وذكرت مستوى النضج والمعيار دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#3": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية لكنها لم تذكر رمز المعيار (MCM.MQ.1) أو رموز المواصفات المطلوبة صراحة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#9": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر جميع السياسات المطلوبة، تشير للمعيار ومستوى النضج بشكل صحيح، وتضيف تفاصيل تنظيمية دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#5": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج نفسه الوارد في الإجابة المرجعية دون تناقض معها."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#11": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة تذكر معيار DAM.MQ.2 بدلاً من DAM.MQ.1 وتضيف متطلبات ووثائق غير مطلوبة في مستوى النضج الأول حسب المرجع."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#10": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر بعض المؤشرات لكنها تغفل المتطلبات التفصيلية لبطاقة كل مؤشر كما هو محدد في المعيار DCM.MQ.3 (DCM.4.5)، ولا تذكر جميع العناصر المطلوبة في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#14": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية لكنها أغفلت ذكر ضرورة أن يكون تقرير التقييم المبدئي معتمداً وحددت بعض المتطلبات بشكل عام دون تفصيل جميع العناصر المطلوبة مثل قائمة جرد مصادر البيانات والتطبيقات."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#19": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة ذكرت نماذج احتساب الرسوم بشكل صحيح لكنها أغفلت الإشارة إلى ضرورة إرفاق وثيقة معتمدة وسارية من صاحب الصلاحية كما ورد في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#23": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج نفسه كما في الإجابة المرجعية دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#22": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة شملت معظم المتطلبات بدقة لكنها أغفلت ذكر إحصائيات الاستخدام والتحميلات وتاريخ آخر تحديث، وأضافت متطلبات ليست ضمن الحد الأدنى المذكور في المعيار."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#16": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تغطي جميع المتطلبات المذكورة في الإجابة المرجعية وتستند إلى نفس المعيار دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#18": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة أغفلت ذكر آلية احتساب الدرجات لتحديد وترتيب الأولويات، رغم تغطيتها للمعايير والترجيح بشكل صحيح."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#24": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية لكنها لم تذكر رمز المعيار (DC.MQ.2) أو رموز المواصفات المطلوبة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#20": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلبات الأساسية، والمعيار (DVR.MQ.1)، ومستوى النضج الأول، وتفصّل العناصر المطلوبة دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#31": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة ذكرت جميع المؤشرات المطلوبة ومستوى النضج والمعيار بشكل صحيح ومتسق مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#26": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة لم تذكر المتطلبات الأساسية للهيكل التنظيمي والأدوار والصلاحيات كما في المرجعية، وركزت على وثائق تتعلق بمراكز البيانات وإدارة التغيير دون الإشارة المباشرة لمعيار DG.MQ.3 أو رموزه."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#29": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية لكنها أغفلت ذكر ضرورة إرفاق جميع أدلة المستوى الرابع، ولم توضح تفاصيل الأتمتة أو الموارد المخصصة لخطة التحسين المستمر كما ورد في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#30": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية في غياب الوثائق لكنها لم تذكر رمز المعيار (DQ.MQ.3) كما ورد في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#28": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر معظم الأدلة المطلوبة، لكنها تغفل بعض العناصر مثل تقرير التدقيقات المنتظمة، وتقرير إصدارات الأداة، وأدلة التدريب، كما أضافت عناصر غير مطلوبة مثل بطاقات الأداء ولوحات التحكم."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#27": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر بوضوح عدم وجود وثائق مطلوبة وتستند إلى المعيار دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#34": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر بعض الوثائق ذات الصلة لكنها تغفل ذكر متطلبات أساسية مثل تقارير حالة تنفيذ الخطط وخارطة الطريق وأدوار ومسؤوليات الإدارة، ولم تذكر رمز المعيار."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#32": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتغطي معظم المتطلبات لكنها لم تذكر بشكل صريح مراقبة أداء قواعد البيانات أو SLAs/OLAs، كما أضافت عناصر غير مطلوبة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#36": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة لم تذكر المتطلبات المحددة في الإجابة المرجعية (تقرير خريطة الطريق وتقرير إطار العمل)، وبدلاً من ذلك أدرجت متطلبات أخرى غير مطلوبة لهذا المعيار أو المستوى."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#33": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية لكنها أغفلت ذكر إثبات الإتمتة وآليات التحسين المستمر ولم تذكر رموز المواصفات المطلوبة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#39": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المؤشرات المطلوبة ومستوى النضج الرابع وتستند إلى المعيار دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#38": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر بعض الأدلة المطلوبة، لكنها تغفل ذكر أدلة محددة مثل أدلة على طلبات مشاركة البيانات وردود الجهة ونموذج اتفاقية مشاركة البيانات المطور، وتضيف عناصر غير مطلوبة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#37": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية لكنها ركزت فقط على نمذجة البيانات دون ذكر هندسة البيانات، وأضافت متطلبات لم تُذكر في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#40": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر بعض المتطلبات الصحيحة مثل وثيقة دورة الحياة وعينات المشاركة، لكنها تتوسع بإضافة متطلبات غير مطلوبة وتغفل اشتراط إرفاق جميع أدلة المستوى الثاني بشكل صريح."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#41": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة أغفلت ذكر إثبات إتمتة ممارسات إدارة البيانات الرئيسية والمرجعية، وهو عنصر أساسي مذكور في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#43": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة صحيحة لكنها أغفلت توضيح أن التقارير تُعد يدوياً ولا توجد تقنيات أو أدوات مستخدمة، كما ورد في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#44": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر بعض الوثائق المطلوبة لكنها تفتقد تفاصيل محددة مثل قياس مؤشرات الأداء الرئيسية وتوثيق طلبات التغيير، وتكرر بعض العناصر دون توضيح كافٍ، كما تذكر وثائق إضافية غير مطلوبة صراحة في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#42": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتغطي معظم المتطلبات، لكنها تضيف عناصر غير مذكورة في المرجعية (مثل تحليلات الخدمة الذاتية وخطة خارطة الطريق) وتفصل بعض البنود بشكل زائد، دون ذكر صريح للحوكمة الشاملة للمواضيع الناشئة مثل أخلاقيات الذكاء الاصطناعي."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#45": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر جميع المؤشرات المطلوبة وتحدد مستوى النضج والمعيار بشكل صحيح دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#46": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية لكنها أغفلت ذكر تقرير تقييم القيمة والأثر، ولم تذكر التصنيف والحجم لكل مجموعة بيانات بشكل صريح."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#47": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتغطي معظم العناصر المطلوبة لكنها لم تذكر رمز المعيار (OD.MQ.2) أو رموز المواصفات صراحة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#50": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية في عدم وجود وثائق مطلوبة، لكنها لم تذكر رمز المعيار (PDP.MQ.1) أو أي من رموز المواصفات."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#55": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة لم تذكر رمز المعيار DQ.MQ.1 أو أي من رموز مواصفاته كما هو مطلوب في التصنيف الصحيح."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#53": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة شملت جميع العناصر الأساسية المطلوبة وذكرت مستوى النضج والمعيار بشكل صحيح دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#57": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة ذكرت جميع المؤشرات المطلوبة في الإجابة المرجعية وأضافت تفاصيل تنظيمية دون تناقض مع المعيار أو مستوى النضج."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#56": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة ذكرت جميع المكونات المطلوبة ووضحت ارتباطها بالمستوى الخامس من المعيار دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#54": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية لكنها أغفلت ذكر عدد التقييمات/التصنيفات المضافة لأصول البيانات."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#61": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلبات الأساسية للمعيار DAM.MQ.1 ومستوى النضج الخامس وتضيف تفاصيل داعمة دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#59": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة ذكرت جميع المؤشرات المطلوبة، وحددت المعيار ومستوى النضج بشكل صحيح ومتسق مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#63": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتغطي معظم المتطلبات، لكنها توسعت بإضافة تفاصيل لم تُذكر في المرجعية ولم تذكر رمز المعيار أو رموز المواصفات صراحة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#58": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية وتغطي معظم المتطلبات، لكنها أضافت تفاصيل غير مطلوبة حول البيانات المفتوحة والأتمتة لم ترد في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#62": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلبات الأساسية للمعيار DAM.MQ.2 في مستوى النضج الثالث وتضيف تفاصيل وأمثلة دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#64": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر جميع المخرجات المطلوبة وتحدد مستوى النضج والمعيار بشكل صحيح ومتسق مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#65": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر الهدف من تقرير المراقبة في مستوى النضج الرابع وفق المعيار RMD.MQ.1 وتوضح دور مؤشرات الأداء وتوصيات التحسين دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#66": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلبات الأساسية بشكل متسق مع الإجابة المرجعية، وتستوفي ذكر المعيار ومستوى النضج دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#71": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج نفسه وتفصل عناصر بطاقة المؤشر دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#69": {
+  "label": "partial",
+  "reason": "الإجابة المولدة أغفلت ذكر قائمة مؤشرات الأداء المحدثة وإثباتات الشراكات الجديدة المطلوبة في مستوى النضج الخامس."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#68": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتغطي معظم المتطلبات لكنها أضافت تفاصيل غير مطلوبة (مثل التصاريح) ولم تذكر بوضوح ضرورة إرفاق الوثائق كما ورد في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#70": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر جميع المتطلبات الواردة في الإجابة المرجعية وتحدد مستوى النضج والمعيار بشكل صحيح مع إضافة تفاصيل داعمة دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#72": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج نفسه دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#73": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة شملت جميع الحالات المطلوبة وذكرت مستوى النضج والمعيار بشكل صحيح دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#74": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر جميع المتطلبات الواردة في الإجابة المرجعية وتحدد مستوى النضج والمعيار بشكل صحيح دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#75": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة تتحدث عن عمليات البيانات الوصفية ولا تذكر متطلبات معيار إدارة إشعارات الخصوصية والموافقات وحقوق أصحاب البيانات أو رموز المواصفات ذات الصلة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#81": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة شملت جميع العناصر المطلوبة في الإجابة المرجعية وأضافت تفاصيل داعمة دون تناقض، وذكرت المعيار ومستوى النضج بشكل صحيح."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#76": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع الإجابة المرجعية وتذكر المتطلبات الأساسية، لكنها تضيف متطلبات لم تُذكر في المرجعية وتفتقر لتفصيل بعض العناصر المطلوبة مثل تفاصيل خطة العمل التنفيذية وخارطة الطريق التنفيذية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#79": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة تركز على إدارة الذكاء الاصطناعي والتحليلات ومصادر البيانات الجديدة، ولا تذكر عمليات إدارة البيانات الوصفية أو تقاريرها كما هو مطلوب في المعيار MCM.MQ.3."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#82": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تغطي جميع التفاصيل المطلوبة وتذكر المعيار ومستوى النضج بشكل صحيح دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#85": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة شملت جميع الأدلة المطلوبة للمستوى الثالث وأضافت أدلة من مستويات أخرى دون ذكر أن بعضها خاص بمستويات أدنى، مما قد يسبب لبساً في تحديد متطلبات المستوى الثالث تحديداً."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#83": {
+  "label": "partial",
+  "reason": "الإجابة المولدة متسقة مع المرجعية وتذكر معظم المكونات المطلوبة ومستوى النضج والمعيار، لكنها لم تذكر التوصيات لتحسين الأداء والوثائق الداعمة لحساب قيم المؤشرات."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#84": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر المتطلبات الأساسية لكنها تضيف عناصر غير مطلوبة (خطة الرقمنة وخارطة طريق للتحول الرقمي) ولم تذكر صراحة ضرورة تغطية الحد الأدنى من مواصفات المجال."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#88": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة أغفلت ذكر الاعتماد من صاحب الصلاحية وتاريخ السريان وحداثة الاستراتيجية، رغم تغطيتها لبقية المتطلبات بشكل صحيح."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#91": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة لم تذكر ضرورة أن يكون التقرير محدثاً ومعتمداً من صاحب الصلاحية أو أن يكون وفقاً لنتائج قياس مؤشرات الأداء والمستجدات ذات الصلة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#92": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة أغفلت ذكر إرفاق تقرير حالة تنفيذ خطة ذكاء الأعمال وخارطة الطريق، ولم تذكر رمز المعيار."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#96": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر جميع المتطلبات والمعيار ومستوى النضج بشكل مطابق للإجابة المرجعية دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#93": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر جميع العناصر المطلوبة وتستند إلى نفس المعيار ومستوى النضج، مع إضافة تفاصيل توضيحية لا تتعارض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#97": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة شملت جميع العناصر المطلوبة وذكرت مستوى النضج والمعيار بشكل صحيح دون تناقض مع الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#98": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر جميع المتطلبات الأساسية للمعيار ومستوى النضج وتطابق الإجابة المرجعية دون تناقض."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|SDAIA#5": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تشرح المجالات والمنصات المستخدمة لكنها لم تذكر طريقة الاحتساب الرياضية (المعادلة) أو تحويل الدرجات كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#99": {
+  "label": "correct",
+  "reason": "الإجابة المولّدة تذكر المتطلب والمعيار ومستوى النضج نفسه وتوضح ضرورة وجود دليل على الممارسات الحالية لتصنيف البيانات دون تناقض مع المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|SDAIA#4": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية وتذكر معظم المنصات المطلوبة ووظيفتها، لكنها أغفلت ذكر مختبرات البيانات التشاركية (CDL) وتوكلنا، ولم توضح بوضوح كافٍ أن الجهات الحكومية يُطلب منها استخدامها لإدارة البيانات وحوكمتها ومشاركتها."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|QWEN#100": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة متسقة مع المرجعية لكنها أغفلت ذكر ضرورة إرفاق تقرير يبين الممارسات الحالية ونتيجة التقييم المبدئي وفق نظام حماية البيانات الشخصية وتفاصيل أنواع البيانات والتحديات، ولم تذكر رمز المعيار."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|SDAIA#9": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة لم تجب عن السؤال وتدعي عدم وجود معلومات بينما الإجابة المرجعية توضح إمكانية تغيير الوزن في الدورات اللاحقة."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|SDAIA#6": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة لم تذكر فترة التقييم الصحيحة كما وردت في الإجابة المرجعية وأفادت بعدم توفر المعلومة رغم وجودها."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|SDAIA#12": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة لم تذكر متطلبات التكامل الثلاثة المحددة في المرجعية وذكرت معياراً خاطئاً (OE) بدلاً من DSI."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|SDAIA#13": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة تنكر وجود المعلومة بينما الإجابة المرجعية توضح المتطلب بوضوح، ما يعد تناقضاً وعدم إجابة عن السؤال."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|SDAIA#11": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة تنفي وجود الأوزان بينما الإجابة المرجعية تذكرها بوضوح مع طريقة الحساب، ما يجعلها مناقضة للمرجع."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|SDAIA#14": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة لم تذكر أن المقصود هو عدد المجموعات الجديدة خلال دورة التقييم ولم توضح أن التحديثات لا تُحتسب، لكنها متسقة مع المرجعية من حيث المفهوم العام."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|SDAIA#15": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة تنفي وجود معيار متعلق بالوقت المستغرق لمعالجة الطلب، بينما الإجابة المرجعية تذكر تفاصيل واضحة حول ذلك."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|SDAIA#19": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة لم تذكر تعريف أصول التقارير كما في المرجعية وناقضت المفهوم بربطه بالأدلة الداعمة بدلاً من مؤشرات الأداء الرئيسية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|SDAIA#18": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة تنفي وجود طريقة محددة بينما الإجابة المرجعية تذكر طريقة واضحة لتحديد العدد المطلوب."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|SDAIA#20": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة لم تذكر المتطلب الأساسي بأن عدد أصول التقارير يجب أن يكون ثلاثة أضعاف عدد الأنظمة المطلوب فهرستها، وتدعي عدم وجود متطلب عددي رغم وجوده في المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|SDAIA#17": {
+  "label": "partial",
+  "reason": "الإجابة المولّدة تذكر بعض المتطلبات بشكل عام وتربطها بمستوى النضج الصحيح، لكنها لا توضح بشكل دقيق ضرورة إضافة النظام تحت جانب النظام مع الأنظمة الفرعية ورفع جميع البيانات الوصفية التقنية كما في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|SDAIA#21": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة لم تذكر أي من قواعد جودة البيانات أو المعايير المطلوبة كما وردت في الإجابة المرجعية."
+ },
+ "judge2|rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct|SDAIA#23": {
+  "label": "incorrect",
+  "reason": "الإجابة المولّدة تنكر وجود تعريف للمشكلات التشغيلية بينما الإجابة المرجعية تقدم تعريفاً واضحاً ومحدداً لها ضمن سياق استجابة حل التكامل مع NDL."
+ }
+}

@@ -1,0 +1,343 @@
+{
+ "per_system": {
+  "base|Qwen_Qwen2.5-3B-Instruct": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.056,
+   "gpt41": 0.341,
+   "agree": 0.423,
+   "kappa": 0.104
+  },
+  "rag|Qwen_Qwen2.5-3B-Instruct": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.338,
+   "gpt41": 0.546,
+   "agree": 0.522,
+   "kappa": 0.222
+  },
+  "ft|Qwen_Qwen2.5-3B-Instruct": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.215,
+   "gpt41": 0.337,
+   "agree": 0.694,
+   "kappa": 0.467
+  },
+  "ftrag|Qwen_Qwen2.5-3B-Instruct": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.277,
+   "gpt41": 0.415,
+   "agree": 0.605,
+   "kappa": 0.398
+  },
+  "base-tpl|Qwen_Qwen2.5-3B-Instruct": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.002,
+   "gpt41": 0.161,
+   "agree": 0.682,
+   "kappa": 0.015
+  },
+  "rag-tpl|Qwen_Qwen2.5-3B-Instruct": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.277,
+   "gpt41": 0.402,
+   "agree": 0.61,
+   "kappa": 0.41
+  },
+  "ft-tpl|Qwen_Qwen2.5-3B-Instruct": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.207,
+   "gpt41": 0.332,
+   "agree": 0.68,
+   "kappa": 0.449
+  },
+  "ftrag-tpl|Qwen_Qwen2.5-3B-Instruct": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.282,
+   "gpt41": 0.398,
+   "agree": 0.623,
+   "kappa": 0.422
+  },
+  "base|gpt-4.1-mini-2025-04-14": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.276,
+   "gpt41": 0.555,
+   "agree": 0.426,
+   "kappa": 0.037
+  },
+  "rag|gpt-4.1-mini-2025-04-14": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.446,
+   "gpt41": 0.692,
+   "agree": 0.459,
+   "kappa": 0.198
+  },
+  "base-tpl|gpt-4.1-mini-2025-04-14": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.103,
+   "gpt41": 0.419,
+   "agree": 0.37,
+   "kappa": 0.091
+  },
+  "rag-tpl|gpt-4.1-mini-2025-04-14": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.472,
+   "gpt41": 0.59,
+   "agree": 0.633,
+   "kappa": 0.464
+  },
+  "rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.371,
+   "gpt41": 0.57,
+   "agree": 0.511,
+   "kappa": 0.237
+  },
+  "rag-fixed_hybrid-bgem3_bge|Qwen_Qwen2.5-3B-Instruct": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.344,
+   "gpt41": 0.551,
+   "agree": 0.501,
+   "kappa": 0.213
+  },
+  "rag-adaptive_hybrid-e5_bge|gpt-4.1-mini-2025-04-14": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.459,
+   "gpt41": 0.704,
+   "agree": 0.426,
+   "kappa": 0.153
+  },
+  "rag-fixed_hybrid-bgem3_bge|gpt-4.1-mini-2025-04-14": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.455,
+   "gpt41": 0.678,
+   "agree": 0.496,
+   "kappa": 0.253
+  }
+ },
+ "comparisons": {
+  "Qwen RAG - base": {
+   "n": 575,
+   "gemini": [
+    0.283,
+    [
+     0.255,
+     0.31
+    ]
+   ],
+   "gpt41": [
+    0.205,
+    [
+     0.177,
+     0.232
+    ]
+   ]
+  },
+  "GPT RAG - base": {
+   "n": 575,
+   "gemini": [
+    0.17,
+    [
+     0.137,
+     0.204
+    ]
+   ],
+   "gpt41": [
+    0.137,
+    [
+     0.108,
+     0.167
+    ]
+   ]
+  },
+  "FT - base": {
+   "n": 575,
+   "gemini": [
+    0.159,
+    [
+     0.133,
+     0.186
+    ]
+   ],
+   "gpt41": [
+    -0.004,
+    [
+     -0.031,
+     0.023
+    ]
+   ]
+  },
+  "FT+RAG - RAG": {
+   "n": 575,
+   "gemini": [
+    -0.062,
+    [
+     -0.095,
+     -0.029
+    ]
+   ],
+   "gpt41": [
+    -0.131,
+    [
+     -0.159,
+     -0.103
+    ]
+   ]
+  },
+  "Qwen RAG - GPT base": {
+   "n": 575,
+   "gemini": [
+    0.063,
+    [
+     0.033,
+     0.093
+    ]
+   ],
+   "gpt41": [
+    -0.009,
+    [
+     -0.033,
+     0.016
+    ]
+   ]
+  },
+  "GPT RAG - Qwen RAG": {
+   "n": 575,
+   "gemini": [
+    0.108,
+    [
+     0.078,
+     0.137
+    ]
+   ],
+   "gpt41": [
+    0.146,
+    [
+     0.118,
+     0.175
+    ]
+   ]
+  },
+  "Template, Qwen base": {
+   "n": 575,
+   "gemini": [
+    -0.054,
+    [
+     -0.068,
+     -0.041
+    ]
+   ],
+   "gpt41": [
+    -0.18,
+    [
+     -0.205,
+     -0.155
+    ]
+   ]
+  },
+  "Template, Qwen RAG": {
+   "n": 575,
+   "gemini": [
+    -0.061,
+    [
+     -0.093,
+     -0.03
+    ]
+   ],
+   "gpt41": [
+    -0.144,
+    [
+     -0.174,
+     -0.115
+    ]
+   ]
+  },
+  "Template, FT": {
+   "n": 575,
+   "gemini": [
+    -0.008,
+    [
+     -0.029,
+     0.013
+    ]
+   ],
+   "gpt41": [
+    -0.004,
+    [
+     -0.023,
+     0.013
+    ]
+   ]
+  },
+  "Template, FT+RAG": {
+   "n": 575,
+   "gemini": [
+    0.005,
+    [
+     -0.017,
+     0.028
+    ]
+   ],
+   "gpt41": [
+    -0.017,
+    [
+     -0.036,
+     0.002
+    ]
+   ]
+  },
+  "Template, GPT base": {
+   "n": 575,
+   "gemini": [
+    -0.173,
+    [
+     -0.198,
+     -0.149
+    ]
+   ],
+   "gpt41": [
+    -0.136,
+    [
+     -0.16,
+     -0.113
+    ]
+   ]
+  },
+  "Template, GPT RAG": {
+   "n": 575,
+   "gemini": [
+    0.026,
+    [
+     -0.005,
+     0.057
+    ]
+   ],
+   "gpt41": [
+    -0.103,
+    [
+     -0.134,
+     -0.073
+    ]
+   ]
+  }
+ },
+ "overall_pool_test": {
+  "n": 9200,
+  "agree": 0.541,
+  "kappa": 0.314
+ }
+}

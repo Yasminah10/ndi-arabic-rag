@@ -1,0 +1,7 @@
+variant,word_recall,bigram_recall,exact_fields,fields
+Standard extraction (PyMuPDF get_text),0.9156,0.7601,141,502
+Line rebuild only (no glyph repair),0.9881,0.9051,385,502
++ learned glyph mapping,0.9878,0.9417,397,502
++ manual glyph mapping,0.9921,0.9558,432,502
++ wrong-mapping overrides (full algorithm),0.9923,0.9564,433,502
+Full algorithm without line rebuild,0.9128,0.7878,135,502
