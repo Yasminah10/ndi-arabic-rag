@@ -60,8 +60,10 @@ def analyse(system, model):
 
 def main():
     out = {}
-    for system in ("rag", "rag-tpl"):
+    for system in ("rag", "rag-tpl2"):
         for model in ("Qwen_Qwen2.5-3B-Instruct", "gpt-4.1-mini-2025-04-14"):
+            if not (RQ2 / f"judge_gemini-3.8-flash_{system}_{model}_test.json").exists():
+                continue
             r = analyse(system, model)
             out[f"{system}|{model}"] = r
             share = {k: round(v / r["not_correct"], 3) for k, v in sorted(r["tags"].items(), key=lambda x: -x[1])}

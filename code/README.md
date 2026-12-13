@@ -17,7 +17,10 @@ Implementation of the pipeline in Chapter 3 of the thesis. Scripts are numbered 
 | 7c. RQ1, all 31 configurations on the test set | `15_rq1_test_table.py` | `results/rq1_test_table.tex` |
 | 8. RQ2 | `08_rq2.py <subcommand>` | `data/rq2_contexts.json`, `data/ft/*.jsonl`, `results/rq2/*` |
 | 8b. Gemini judge (round 2) | `run_gemini_when_ready.ps1 -Jobs "..."` (calls `run_gemini_judge.ps1`; retries hourly at the daily quota); cost: `14_gemini_cost.py`; pilot: `13_gemini_pilot.py` | `results/rq2/eval_*_gemini-3.8-flash-v2.jsonl` |
-| 8c. RQ2 round-2 report | `16_round2_report.py` | `results/RQ2_results_round2.md`, `results/round2_tex/*.tex`, `numbers.json` |
+| 8c. RQ2 round-2 report | `16_round2_report.py` | `results/round2_tex/*.tex`, `numbers.json` |
+| 8d. Output template (`--prompt template2`, RAG systems) | GPT-4.1-mini: `run_template2.ps1` (pool), `run_template2_test.ps1` (test), using `22_parallel_generate.py`; Qwen2.5-3B: `09c_pack_colab_round3.py --prompt template2`, then `colab/rq2_round3.ipynb`, then `run_qwen_tpl2_judge.ps1` | `results/rq2/*rag-tpl2*` |
+| 8e. Template vs default (both judges, bootstrap CIs) | `23_template_compare.py --set pool\|test\|all [--source human]` | console |
+| 8f. Error analysis; judge agreement | `20_error_analysis.py`; `21_judge_agreement_v2.py` | `results/error_analysis.json`; `results/judge_agreement_v3.json` |
 
 ## RQ2 run order (needs `OPENAI_API_KEY` set in your environment)
 

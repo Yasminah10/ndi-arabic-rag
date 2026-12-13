@@ -1,0 +1,243 @@
+{
+ "per_system": {
+  "base|Qwen_Qwen2.5-3B-Instruct": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.056,
+   "gpt41": 0.341,
+   "agree": 0.423,
+   "kappa": 0.104
+  },
+  "rag|Qwen_Qwen2.5-3B-Instruct": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.338,
+   "gpt41": 0.546,
+   "agree": 0.522,
+   "kappa": 0.222
+  },
+  "ft|Qwen_Qwen2.5-3B-Instruct": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.215,
+   "gpt41": 0.337,
+   "agree": 0.694,
+   "kappa": 0.467
+  },
+  "ftrag|Qwen_Qwen2.5-3B-Instruct": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.277,
+   "gpt41": 0.415,
+   "agree": 0.605,
+   "kappa": 0.398
+  },
+  "rag-tpl2|Qwen_Qwen2.5-3B-Instruct": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.348,
+   "gpt41": 0.451,
+   "agree": 0.607,
+   "kappa": 0.432
+  },
+  "base|gpt-4.1-mini-2025-04-14": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.276,
+   "gpt41": 0.555,
+   "agree": 0.426,
+   "kappa": 0.037
+  },
+  "rag|gpt-4.1-mini-2025-04-14": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.446,
+   "gpt41": 0.692,
+   "agree": 0.459,
+   "kappa": 0.198
+  },
+  "rag-tpl2|gpt-4.1-mini-2025-04-14": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.565,
+   "gpt41": 0.645,
+   "agree": 0.703,
+   "kappa": 0.539
+  },
+  "rag-adaptive_hybrid-e5_bge|Qwen_Qwen2.5-3B-Instruct": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.371,
+   "gpt41": 0.57,
+   "agree": 0.511,
+   "kappa": 0.237
+  },
+  "rag-fixed_hybrid-bgem3_bge|Qwen_Qwen2.5-3B-Instruct": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.344,
+   "gpt41": 0.551,
+   "agree": 0.501,
+   "kappa": 0.213
+  },
+  "rag-adaptive_hybrid-e5_bge|gpt-4.1-mini-2025-04-14": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.459,
+   "gpt41": 0.704,
+   "agree": 0.426,
+   "kappa": 0.153
+  },
+  "rag-fixed_hybrid-bgem3_bge|gpt-4.1-mini-2025-04-14": {
+   "splits": "pool+test",
+   "n": 575,
+   "gemini": 0.455,
+   "gpt41": 0.678,
+   "agree": 0.496,
+   "kappa": 0.253
+  }
+ },
+ "comparisons": {
+  "Qwen RAG - base": {
+   "n": 575,
+   "gemini": [
+    0.283,
+    [
+     0.255,
+     0.31
+    ]
+   ],
+   "gpt41": [
+    0.205,
+    [
+     0.177,
+     0.232
+    ]
+   ]
+  },
+  "GPT RAG - base": {
+   "n": 575,
+   "gemini": [
+    0.17,
+    [
+     0.137,
+     0.204
+    ]
+   ],
+   "gpt41": [
+    0.137,
+    [
+     0.108,
+     0.167
+    ]
+   ]
+  },
+  "FT - base": {
+   "n": 575,
+   "gemini": [
+    0.159,
+    [
+     0.133,
+     0.186
+    ]
+   ],
+   "gpt41": [
+    -0.004,
+    [
+     -0.031,
+     0.023
+    ]
+   ]
+  },
+  "FT+RAG - RAG": {
+   "n": 575,
+   "gemini": [
+    -0.062,
+    [
+     -0.095,
+     -0.029
+    ]
+   ],
+   "gpt41": [
+    -0.131,
+    [
+     -0.159,
+     -0.103
+    ]
+   ]
+  },
+  "Qwen RAG - GPT base": {
+   "n": 575,
+   "gemini": [
+    0.063,
+    [
+     0.033,
+     0.093
+    ]
+   ],
+   "gpt41": [
+    -0.009,
+    [
+     -0.033,
+     0.016
+    ]
+   ]
+  },
+  "GPT RAG - Qwen RAG": {
+   "n": 575,
+   "gemini": [
+    0.108,
+    [
+     0.078,
+     0.137
+    ]
+   ],
+   "gpt41": [
+    0.146,
+    [
+     0.118,
+     0.175
+    ]
+   ]
+  },
+  "Template, Qwen RAG": {
+   "n": 575,
+   "gemini": [
+    0.01,
+    [
+     -0.024,
+     0.043
+    ]
+   ],
+   "gpt41": [
+    -0.095,
+    [
+     -0.123,
+     -0.066
+    ]
+   ]
+  },
+  "Template, GPT RAG": {
+   "n": 575,
+   "gemini": [
+    0.119,
+    [
+     0.086,
+     0.151
+    ]
+   ],
+   "gpt41": [
+    -0.047,
+    [
+     -0.075,
+     -0.018
+    ]
+   ]
+  }
+ },
+ "overall_pool_test": {
+  "n": 6900,
+  "agree": 0.531,
+  "kappa": 0.308
+ }
+}

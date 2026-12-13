@@ -53,8 +53,8 @@ def boot(d1, d2, idx, B=10000, seed=0):
 
 
 def main():
-    systems = [(s, m) for m in (Q,) for s in ("base", "rag", "ft", "ftrag", "base-tpl", "rag-tpl", "ft-tpl", "ftrag-tpl")]
-    systems += [(s, G) for s in ("base", "rag", "base-tpl", "rag-tpl")]
+    systems = [(s, m) for m in (Q,) for s in ("base", "rag", "ft", "ftrag", "rag-tpl2", "ftrag-tpl2")]
+    systems += [(s, G) for s in ("base", "rag", "rag-tpl2")]
     systems += [(s, m) for m in (Q, G) for s in ("rag-adaptive_hybrid-e5_bge", "rag-fixed_hybrid-bgem3_bge")]
     res = {"per_system": {}, "comparisons": {}}
     all_g, all_o = [], []
@@ -82,9 +82,8 @@ def main():
     comps = [("Qwen RAG - base", ("rag", Q), ("base", Q)), ("GPT RAG - base", ("rag", G), ("base", G)),
              ("FT - base", ("ft", Q), ("base", Q)), ("FT+RAG - RAG", ("ftrag", Q), ("rag", Q)),
              ("Qwen RAG - GPT base", ("rag", Q), ("base", G)), ("GPT RAG - Qwen RAG", ("rag", G), ("rag", Q)),
-             ("Template, Qwen base", ("base-tpl", Q), ("base", Q)), ("Template, Qwen RAG", ("rag-tpl", Q), ("rag", Q)),
-             ("Template, FT", ("ft-tpl", Q), ("ft", Q)), ("Template, FT+RAG", ("ftrag-tpl", Q), ("ftrag", Q)),
-             ("Template, GPT base", ("base-tpl", G), ("base", G)), ("Template, GPT RAG", ("rag-tpl", G), ("rag", G))]
+             ("Template, Qwen RAG", ("rag-tpl2", Q), ("rag", Q)), ("Template, FT+RAG", ("ftrag-tpl2", Q), ("ftrag", Q)),
+             ("Template, GPT RAG", ("rag-tpl2", G), ("rag", G))]
     print(f"\n{'comparison':24s} {'n':>4s}  {'Gemini diff [CI]':24s} {'GPT-4.1 diff [CI]':24s}")
     for name, a, b in comps:
         if a not in data or b not in data:
@@ -93,7 +92,7 @@ def main():
         g = boot(da, db, 0); o = boot(da, db, 1)
         res["comparisons"][name] = dict(n=g[2], gemini=g[:2], gpt41=o[:2])
         print(f"{name:24s} {g[2]:4d}  {g[0]:+.3f} {str(g[1]):16s} {o[0]:+.3f} {str(o[1]):16s}")
-    (ROOT / "results" / "judge_agreement_v2.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
+    (ROOT / "results" / "judge_agreement_v3.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
 
 
 if __name__ == "__main__":

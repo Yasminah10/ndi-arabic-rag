@@ -51,6 +51,28 @@ TEMPLATE = ("اكتب الإجابة بالصيغة التالية:\n"
             "مستوى النضج: المستوى المعني، أو «غير محدد» إن لم يحدده السؤال\n"
             "المتطلب: ما يجب على الجهة القيام به\n"
             "الأدلة المطلوبة: الوثائق أو الأدلة المطلوبة، إن وُجدت")
+# Template v2 (follow-up, designed from the error analysis): the template answers often named a wrong standard
+# copied from a passage of another standard. v2 labels every passage with the standard(s) of its chunk and tells
+# the model to take the code from the passage that answers the question, or to write "not specified".
+TEMPLATE2 = ("اكتب الإجابة بالصيغة التالية:\n"
+             "المعيار: رمز المعيار واسمه كما يرد في النص الذي يجيب عن السؤال\n"
+             "مستوى النضج: المستوى المعني، أو «غير محدد» إن لم يحدده السؤال\n"
+             "المتطلب: ما يجب على الجهة القيام به\n"
+             "الأدلة المطلوبة: الوثائق أو الأدلة المطلوبة، إن وُجدت\n\n"
+             "كل نص مسبوق برمز المعيار الذي ينتمي إليه، وقد تنتمي النصوص إلى معايير مختلفة. "
+             "اختر المعيار الذي يجيب نصه عن السؤال، ولا تذكر رمز معيار لا يرد في النصوص. "
+             "إن لم تتمكن من تحديد المعيار فاكتب «غير محدد».")
+# Template v3: answer first, then the structured fields; the standard line is dropped when the model is not sure,
+# so that an uncertain answer keeps its content instead of committing to a wrong code.
+TEMPLATE3 = ("ابدأ بإجابة مباشرة عن السؤال في جملة أو جملتين، ثم اذكر التفاصيل بالصيغة التالية:\n"
+             "المعيار: رمز المعيار واسمه كما يرد في النص الذي يجيب عن السؤال\n"
+             "مستوى النضج: المستوى المعني، إن حدده السؤال\n"
+             "المتطلب: ما يجب على الجهة القيام به، بالتفصيل الوارد في النصوص\n"
+             "الأدلة المطلوبة: الوثائق أو الأدلة المطلوبة، إن وُجدت\n\n"
+             "كل نص مسبوق برمز المعيار الذي ينتمي إليه، وقد تنتمي النصوص إلى معايير مختلفة. "
+             "لا تذكر رمز معيار إلا إذا كان النص الذي يحمل هذا الرمز يجيب عن السؤال مباشرة، "
+             "وإن لم تتأكد من المعيار فاحذف سطر المعيار واكتفِ بالمتطلب والأدلة.")
+PROMPT_SUFFIX = {"default": "", "template": "-tpl", "template2": "-tpl2", "template3": "-tpl3", "labels": "-lab"}
 JUDGE_PROMPT = """أنت مقيّم لإجابات أسئلة الامتثال للمؤشر الوطني للبيانات "نضيء".
 قارن الإجابة المولّدة بالإجابة المرجعية، مع مراعاة المعيار المعني ({code}).
 
@@ -207,7 +229,7 @@ def contexts_path(args):
 def sys_name(args):
     t = cfg_tag(args)
     name = f"{args.system}-{t}" if t else args.system
-    return name + "-tpl" if getattr(args, "prompt", "default") == "template" else name
+    return name + PROMPT_SUFFIX[getattr(args, "prompt", "default")]
 
 
 def selected_config():
@@ -221,7 +243,10 @@ def selected_config():
 
 
 def messages(system, q, context=None, template=False):
-    msgs = [{"role": "system", "content": SYSTEM + ("\n\n" + TEMPLATE if template else "")}]
+    """template: False/"default", True/"template", "template2" or "labels" (labels: default prompt, labelled passages)."""
+    prompt = {False: "default", True: "template"}.get(template, template)
+    extra = {"template": TEMPLATE, "template2": TEMPLATE2, "template3": TEMPLATE3}.get(prompt)
+    msgs = [{"role": "system", "content": SYSTEM + ("\n\n" + extra if extra else "")}]
     if system in ("rag", "ftrag"):
         msgs.append({"role": "user", "content": f"{RAG_INSTRUCTION}\n\n{context}\n\nالسؤال: {q['query']}"})
     else:
@@ -229,8 +254,19 @@ def messages(system, q, context=None, template=False):
     return msgs
 
 
-def context_text(chunk_texts):
+def context_text(chunk_texts, labels=None):
+    if labels:
+        return "\n\n".join(f"[{i + 1}] ({l}) {t}" for i, (l, t) in enumerate(zip(labels, chunk_texts)))
     return "\n\n".join(f"[{i + 1}] {t}" for i, t in enumerate(chunk_texts))
+
+
+def chunk_labels(args, chunk_ids, _cache={}):
+    """Standard code(s) of each retrieved chunk, from the structure tags (Stage 1), for the labelled prompts."""
+    chunking = (args.config.split("/")[0] if getattr(args, "config", None) else selected_config()[0])
+    if chunking not in _cache:
+        _cache[chunking] = json.loads((DATA / f"chunks_{chunking}.json").read_text(encoding="utf-8"))
+    ch = _cache[chunking]
+    return ["، ".join(ch[c]["codes"]) if ch[c]["codes"] else "مقدمة المؤشر" for c in chunk_ids]
 
 
 # ---------------------------------------------------------------- subcommands
@@ -364,12 +400,13 @@ def cmd_generate(args):
     for i, q in enumerate(qs):
         if q["id"] in cache:
             continue
-        context = context_text(ctx[q["id"]]["texts"]) if args.system in ("rag", "ftrag") else None
+        labels = chunk_labels(args, ctx[q["id"]]["chunks"]) if args.prompt in ("template2", "template3", "labels") and ctx else None
+        context = context_text(ctx[q["id"]]["texts"], labels) if args.system in ("rag", "ftrag") else None
         for attempt in range(5):
             try:
                 resp = cl.chat.completions.create(model=args.model, temperature=0,
                                                   messages=messages(args.system, q, context,
-                                                                    template=args.prompt == "template"))
+                                                                    template=args.prompt))
                 break
             except Exception as e:
                 if attempt == 4:
@@ -479,14 +516,14 @@ def main():
     g.add_argument("--model", required=True)
     g.add_argument("--set", required=True)
     g.add_argument("--config")
-    g.add_argument("--prompt", choices=["default", "template"], default="default")
+    g.add_argument("--prompt", choices=list(PROMPT_SUFFIX), default="default")
     v = sub.add_parser("evaluate")
     v.add_argument("--system", required=True, choices=["base", "rag", "ft", "ftrag"])
     v.add_argument("--model", required=True)
     v.add_argument("--set", required=True)
     v.add_argument("--judge-model", required=True)
     v.add_argument("--config")
-    v.add_argument("--prompt", choices=["default", "template"], default="default")
+    v.add_argument("--prompt", choices=list(PROMPT_SUFFIX), default="default")
     v.add_argument("--workers", type=int, default=6)
     v.add_argument("--judge-version", type=int, choices=(1, 2), default=2,
                    help="2 = judge also told the specification codes of the standard (default)")
